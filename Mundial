@@ -135,7 +135,7 @@ http://168.228.44.241:9997/play/a052/index.m3u8
 #EXTINF:-1,FOX CR D
 http://201.207.54.159:8000/play/a0as/index.m3u8
 
-#EXTINF:-1 group-title="-",FUTV HD CR
+#EXTINF:-1,FUTV HD CR
 http://201.207.54.159:8000/play/a090/index.m3u8
 #EXTINF:-1,ESPN 2 HD
 https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8
