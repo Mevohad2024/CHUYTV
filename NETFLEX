@@ -9,6 +9,12 @@ http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eKbk20nWRQ
 #EXTINF:-1 xc_vm-id="424681" tvg-name="Linternas S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3xZjKw6EsojXfH1cMTzzRfBBka3.jpg" group-title="HBO",Linternas S01E08
 http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eI6zj3v3mYoOisQyO5ScVql#.mkv
 
+#EXTINF:-1 xc_vm-id="429175" tvg-name="Hermanastras (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="ESTRENOS 2026",Hermanastras (2026)
+http://fivetv.org:25461/play/z2OSumI6EH-3MbWQcMS5joiCZheBjzOsMkZ_uwTkwPzgP-NombV8SXXG8AO3TKSu#.mkv
+#EXTINF:-1 xc_vm-id="379828" tvg-name="Amos del Universo (2026)" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/cDw6Qp3aNZ5x8hWZl35nR2qvMqk.jpg" group-title="ESTRENOS 2026",Amos del Universo (2026)
+http://fivetv.org:25461/play/z2OSumI6EH-3MbWQcMS5joa4ZI259TA3cSF02fUnmXdPZ_C5AC9tunu7df4GbkyA#.mkv
+#EXTINF:-1 xc_vm-id="422919" tvg-name="Spider-Man: Un nuevo día (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBFjaDWfNslvrs6bJjknmG27wOS.jpg" group-title="ESTRENOS 2026",Spider-Man: Un nuevo día (2026)
+http://fivetv.org:25461/play/z2OSumI6EH-3MbWQcMS5jl-hVRRAL6T0Sc5vkFzr29bUqvUs4ci5XA0QRXZp3lMg#.mkv
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://redworld.pro:8880/images/2064e09a148fc105e4baa3d31b8a0ef5.jpg",Avatar: Aang, El último Maestro Aire (2026)
 
