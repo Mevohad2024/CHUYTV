@@ -1,18 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-name="Linternas (2026) S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onBO4v52N3ikLaajwzOZ6AbXlNJ.jpg" group-title="⚡️SERIES DE HBO♾️",Linternas (2026) S01 E04
-https://superflash.ovh:443/series/Karinna1349/3FYcbdbCx2GK/1628482.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas (2026) S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onBO4v52N3ikLaajwzOZ6AbXlNJ.jpg" group-title="⚡️SERIES DE HBO♾️",Linternas (2026) S01 E05
-https://superflash.ovh:443/series/Karinna1349/3FYcbdbCx2GK/1641110.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas (2026) S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onBO4v52N3ikLaajwzOZ6AbXlNJ.jpg" group-title="⚡️SERIES DE HBO♾️",Linternas (2026) S01 E06
-https://superflash.ovh:443/series/Karinna1349/3FYcbdbCx2GK/1654625.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas (2026) S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onBO4v52N3ikLaajwzOZ6AbXlNJ.jpg" group-title="⚡️SERIES DE HBO♾️",Linternas (2026) S01 E07
-https://superflash.ovh:443/series/Karinna1349/3FYcbdbCx2GK/1662324.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas (2026) S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onBO4v52N3ikLaajwzOZ6AbXlNJ.jpg" group-title="⚡️SERIES DE HBO♾️",Linternas (2026) S01 E08
-https://superflash.ovh:443/series/Karinna1349/3FYcbdbCx2GK/1679206.mkv
-
-#EXTINF:-1 xc_vm-id="424677" tvg-name="Linternas S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9gi1cM2fK6Qd9SQTw9OcuGKxkUL.jpg" group-title="HBO",Linternas S01E04
-http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eKIULWeICA2Iu_2pdXo6on2#.mkv
 #EXTINF:-1 xc_vm-id="424678" tvg-name="Linternas S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvCuIkY7KQneuanipkmI3G110y6.jpg" group-title="HBO",Linternas S01E05
 http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eJqqFTkT1Xpo0rkRTPtFWfr#.mkv
 #EXTINF:-1 xc_vm-id="424679" tvg-name="Linternas S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnaPnNgtufzsNjX1V9MbcwlCIqd.jpg" group-title="HBO",Linternas S01E06
@@ -28,7 +15,6 @@ http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eI6zj3v3mY
 
 #EXTINF:-1 tvg-id="" tvg-logo="http://redworld.pro:8880/images/fca1d2ef1ec0e2c83c0124a3a0dd8443.jpg" ,Spider-Man: Un nuevo Día (2026)
 
-#EXTINF:-1 tvg-id="" tvg-logo="http://redworld.pro:8880/images/fca1d2ef1ec0e2c83c0124a3a0dd8443.jpg",Spider-Man: Un nuevo día (2026)
 
 #EXTINF:-1 tvg-id="" tvg-name="He-Man y los masters del universo (2026)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_-6V12aH0_LbJ40rmNqcKUbnDTPhroosph3cOUgDQQ&s=10" ,He-Man y los masters del universo (2026)
 
