@@ -1,23 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1 xc_vm-id="424679" tvg-name="Linternas S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnaPnNgtufzsNjX1V9MbcwlCIqd.jpg" group-title="HBO",Linternas S01E06
-http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5mfeaaDQvfkDSE-xREpQLE9pfOFKcxPxCeznWnx6W8aI#.mkv
-#EXTINF:-1 xc_vm-id="424680" tvg-name="Linternas S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2wbrXeU208WfcASX4QM9DZHPfh6.jpg" group-title="HBO",Linternas S01E07
-http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5nyEdO_Siw_qTs4g5ZbITtmkbqwOUW5DeJfet5_WVjWU#.mkv
-#EXTINF:-1 xc_vm-id="424681" tvg-name="Linternas S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3xZjKw6EsojXfH1cMTzzRfBBka3.jpg" group-title="HBO",Linternas S01E08
-http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5jwXnVsBBmO3g4v_QMU2MsMeeucDhLy0tTdZW9P5FtIK#.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E06" tvg-logo="http://redworld.pro:8880/images/304da9253a68dea0ed5c1555d80e379b.jpg" group-title="⭐️ Series Netflix ",Linternas S01 E06
-http://superxlatino.com:8880/series/gonzalo8829291@/YjzfesrxAG6V/562468.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E07" tvg-logo="http://redworld.pro:8880/images/b111e70380ae26186aa757fdae0acf58.jpg" group-title="⭐️ Series Netflix ",Linternas S01 E07
-http://superxlatino.com:8880/series/gonzalo8829291@/YjzfesrxAG6V/563148.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E08" tvg-logo="http://redworld.pro:8880/images/cf6eb15bea60903e41602bb4071310bd.jpg" group-title="⭐️ Series Netflix ",Linternas S01 E08
-http://superxlatino.com:8880/series/gonzalo8829291@/YjzfesrxAG6V/564028.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/lnaPnNgtufzsNjX1V9MbcwlCIqd.jpg" group-title="HBO MAX ",Linternas S01 E06
-http://cineplay.vip:2086/series/JeseNX/twf2BqBPJm/573990.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/sZNpNcHcTSd9qRD1ig7EmO6SsZ8.jpg" group-title="HBO MAX ",Linternas S01 E07
-http://cineplay.vip:2086/series/JeseNX/twf2BqBPJm/574419.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Linternas S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/wlAMmhDH2MjHpt6d3d4ymEvO3Hd.jpg" group-title="HBO MAX ",Linternas S01 E08
-http://cineplay.vip:2086/series/JeseNX/twf2BqBPJm/575616.mkv
+
 
 #EXTINF:-1 xc_vm-id="429175" tvg-name="Hermanastras (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="ESTRENOS 2026",Hermanastras (2026)
 http://fivetv.org:25461/play/z2OSumI6EH-3MbWQcMS5joiCZheBjzOsMkZ_uwTkwPzgP-NombV8SXXG8AO3TKSu#.mkv
