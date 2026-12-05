@@ -1,13 +1,11 @@
 #EXTM3U
 
-#EXTINF:-1 xc_vm-id="424678" tvg-name="Linternas S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvCuIkY7KQneuanipkmI3G110y6.jpg" group-title="HBO",Linternas S01E05
-http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eJqqFTkT1Xpo0rkRTPtFWfr#.mkv
 #EXTINF:-1 xc_vm-id="424679" tvg-name="Linternas S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnaPnNgtufzsNjX1V9MbcwlCIqd.jpg" group-title="HBO",Linternas S01E06
-http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eKn0fltvuQqK7Aq1hNBetAc#.mkv
+http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5mfeaaDQvfkDSE-xREpQLE9pfOFKcxPxCeznWnx6W8aI#.mkv
 #EXTINF:-1 xc_vm-id="424680" tvg-name="Linternas S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2wbrXeU208WfcASX4QM9DZHPfh6.jpg" group-title="HBO",Linternas S01E07
-http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eKbk20nWRQGqOSux-3GscVT#.mkv
+http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5nyEdO_Siw_qTs4g5ZbITtmkbqwOUW5DeJfet5_WVjWU#.mkv
 #EXTINF:-1 xc_vm-id="424681" tvg-name="Linternas S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3xZjKw6EsojXfH1cMTzzRfBBka3.jpg" group-title="HBO",Linternas S01E08
-http://fivetv.org:25461/play/uMQFqF_a5sk3XrBks5mPnjXgzg5I-A0asL02EsII9eI6zj3v3mYoOisQyO5ScVql#.mkv
+http://fivetv.org:25461/play/EHwxc6qppBr6K-T2mGHi5jwXnVsBBmO3g4v_QMU2MsMeeucDhLy0tTdZW9P5FtIK#.mkv
 
 #EXTINF:-1 xc_vm-id="429175" tvg-name="Hermanastras (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg" group-title="ESTRENOS 2026",Hermanastras (2026)
 http://fivetv.org:25461/play/z2OSumI6EH-3MbWQcMS5joiCZheBjzOsMkZ_uwTkwPzgP-NombV8SXXG8AO3TKSu#.mkv
