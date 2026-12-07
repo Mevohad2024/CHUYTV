@@ -1,8 +1,29 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" 
-http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/548823.mp4
-
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E01" tvg-logo="http://redworld.pro:8880/images/7636503a0b8b330a647719aee12f11aa.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E01
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/564302.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E02" tvg-logo="http://redworld.pro:8880/images/309fc00f82c84995c3bc87f1263c2adf.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E02
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/564640.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E03" tvg-logo="http://redworld.pro:8880/images/7d8398d8c7947050ea8f6b686e3ec85a.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E03
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/565156.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E04" tvg-logo="http://redworld.pro:8880/images/1f7f116fc12e85f8e6f759eb91620c90.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E04
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/565481.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E05" tvg-logo="http://redworld.pro:8880/images/2f78b639c0f3bda7f91bd2971cd18766.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E05
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/567040.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E06" tvg-logo="http://redworld.pro:8880/images/1e648b40af3fd4c42f26170b00fe682b.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E06
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/567058.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E07" tvg-logo="http://redworld.pro:8880/images/0c9c6724a27f2fa4938760b2bd48ebc8.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E07
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/567801.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E08" tvg-logo="http://redworld.pro:8880/images/1bb2694db19d35f2b5ebb5e7b3d42f20.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E08
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/567807.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E09" tvg-logo="http://redworld.pro:8880/images/d4492472afd313c3d9a370a39787d059.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E09
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/568108.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E10" tvg-logo="http://redworld.pro:8880/images/1bb2694db19d35f2b5ebb5e7b3d42f20.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E10
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/568116.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E11" tvg-logo="http://redworld.pro:8880/images/1bb2694db19d35f2b5ebb5e7b3d42f20.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E11
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/568466.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Doctora X S01 E12" tvg-logo="http://redworld.pro:8880/images/8d3017ba9c70fa627c3597962d023980.jpg" group-title="⭐️ Series Netflix ",Doctora X S01 E12
+http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/568479.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Fiebre de primavera S01 E01" tvg-logo="http://redworld.pro:8880/images/eca26f55b4fef944324e7d6ba9e99f3d.jpg" group-title="⭐️ Series Amazon ",Fiebre de primavera S01 E01
 http://redworld.pro:8880/series/abelardi90351/aDPtM5BcCNUN/489662.mp4
