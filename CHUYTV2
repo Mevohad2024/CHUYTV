@@ -37,13 +37,13 @@ http://45.70.201.81:8000/play/a013/index.m3u8
 http://190.121.128.220:19784/play/a05f/index.m3u8
 
 #EXTINF:0 type="stream" channelId="41",Nickelodeon HD
-http://181.119.108.43:9001/play/a0g6/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="322" , NICK JR.
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0i5/index.m3u8
-http://181.119.108.43:9001/play/a0g7/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1",CARTOON NETWORK
 http://45.5.119.43:4000/play/a029/index.m3u8
@@ -63,7 +63,6 @@ http://181.78.8.199:8000/play/a09f/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0g1/index.m3u8
 http://181.78.8.199:8000/play/a084/index.m3u8
-http://181.119.108.43:9001/play/a010/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2720" , Disney Channel HD
 ##EXTVLCOPT:network-caching=1000
@@ -71,7 +70,6 @@ http://181.119.108.43:9001/play/a010/index.m3u8
 http://181.78.12.119:16123/play/ch03/index.m3u8
 http://168.228.44.241:9999/play/a01q/index.m3u8
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-http://181.119.108.43:9001/play/a0jw/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2639" , Tooncast
 ##EXTVLCOPT:network-caching=1000
@@ -79,31 +77,26 @@ http://181.119.108.43:9001/play/a0jw/index.m3u8
 http://45.5.119.43:4000/play/a03k/index.m3u8
 http://190.14.10.19:16000/play/a066/index.m3u8
 http://181.78.8.199:8000/play/a09g/index.m3u8
-http://181.119.108.43:9001/play/a0g8/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRMZbaKfAlf8qyUXbqTRqhRPZcFvqap1kJgw&usqp=CAU", DreamWorks HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.229.147.142:8000/play/a05d/index.m3u8
 http://141.136.61.2:8000/play/a0cd/index.m3u8
-http://181.119.108.43:9001/play/a0pz/index.m3u8
 http://138.59.177.78:9999/play/a00m/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1",PASIONES
 http://45.5.119.43:4000/play/a0kq/index.m3u8
 http://168.228.44.241:9999/play/a03m/index.m3u8
-http://181.119.108.43:9001/play/a0p9/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1", Canal claro
 http://200.60.124.20:29000/play/a04w/index.m3u8
-http://181.119.108.43:9001/play/a052/index.m3u8
 http://138.59.177.78:9999/play/a0bm/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1208" , A&E HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0ct/index.m3u8
-http://181.119.108.43:9001/play/a0pl/index.m3u8
 http://45.5.118.139:8000/play/a0gt/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1573" , AXN
@@ -112,20 +105,17 @@ http://45.5.118.139:8000/play/a0gt/index.m3u8
 http://190.11.225.124:5000/live/axn_hd/playlist.m3u8
 http://45.5.119.43:4000/play/a0iy/index.m3u8
 http://181.78.8.199:8000/play/a0cu/index.m3u8
-http://181.119.108.43:9001/play/a0po/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1188" , E!1
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0ac/index.m3u8
 http://45.5.119.43:4000/play/a0gr/index.m3u8
-http://181.119.108.43:9001/play/a0px/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1200" , LIFETIME
 http://45.5.119.43:4000/play/a0gb/index.m3u8
 http://187.245.231.226:8000/play/a0lq/index.m3u8
 http://181.78.8.199:8000/play/a0ai/index.m3u8
-http://181.119.108.43:9001/play/a0pk/index.m3u8
 http://45.173.201.51:4000/play/a0hc/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvGX3fYuKig6aO_6RqlX5_jtJ7MWJhT0d_hLNyUnWdGt9uN5nzA-f42MV&s=10", STAR CHANNEL HD
@@ -133,13 +123,11 @@ http://45.173.201.51:4000/play/a0hc/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0hn/index.m3u8
 http://181.78.8.199:8000/play/a0i9/index.m3u8
-http://181.119.108.43:9001/play/a0e5/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1303" , FX
 http://45.5.119.43:4000/play/a0gw/index.m3u8
 http://190.11.225.124:5000/live/fx_hd/playlist.m3u8
 http://181.78.8.199:8000/play/a0ds/index.m3u8
-http://181.119.108.43:9001/play/a0c8/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1052" , TNT
 ##EXTVLCOPT:network-caching=1000
@@ -149,7 +137,6 @@ http://38.194.226.190:8000/play/a01f/index.m3u8?hls
 http://181.78.8.199:8000/play/a097/index.m3u8
 http://45.5.119.43:4000/play/a0hu/index.m3u8
 http://168.228.44.241:9999/play/a01z/index.m3u8
-http://181.119.108.43:9001/play/a0ci/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7viw-ATvhvEmuDZGg9FbJTZa5jjtqZl3kD7C2HGreEQ&s=10", ENT CHANEL
 http://200.4.195.66:8000/play/a02s/index.m3u8
@@ -162,7 +149,6 @@ http://200.4.195.66:8000/play/a02r/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a09t/index.m3u8
-http://181.119.108.43:9001/play/a0pq/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_GaU52nUoGZAFyd9susUdm7PZNpc9meSRJqBscvKJ0sWn5a6J", PANICO HD
 ##EXTVLCOPT:network-caching=1000
@@ -176,7 +162,6 @@ http://209.61.12.132:9000/play/a02w/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a09w/index.m3u8
-http://181.119.108.43:9001/play/a0pp/index.m3u8
 
 #EXTINF:0 type="stream" channelId="383" , SPACE
 ##EXTVLCOPT:network-caching=1000
@@ -192,7 +177,6 @@ http://190.11.225.124:5000/live/sony_hd/playlist.m3u8
 http://45.5.119.43:4000/play/a0hp/index.m3u8
 http://200.229.147.142:8000/play/a03f/index.m3u8
 http://181.78.8.199:8000/play/a0e6/index.m3u8
-http://181.119.108.43:9001/play/a0pn/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS223-DIhaIa7QhQgiLlAkcJI4cyyJ-myCFwKNFTc3p5g&s=10", Sony Cine
 http://200.4.195.66:8000/play/a00d/index.m3u8
@@ -203,14 +187,12 @@ http://200.4.195.66:8000/play/a00d/index.m3u8
 http://45.5.119.43:4000/play/a03s/index.m3u8
 http://181.78.8.199:8000/play/a0e7/index.m3u8
 http://200.60.124.20:29000/play/a0md/index.m3u8
-http://181.119.108.43:9001/play/a0pm/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2557" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRySya_l85w-lsa3DABk4A6723lA1E88XNylC7Qx2_CvFUZpvDshuouYp_d&s=10", WARNER
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0cb/index.m3u8
 http://168.228.44.241:9999/play/a02d/index.m3u8
-http://181.119.108.43:9001/play/a0e6/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2501" , AMC
 ##EXTVLCOPT:network-caching=1000
@@ -218,7 +200,6 @@ http://181.119.108.43:9001/play/a0e6/index.m3u8
 http://45.5.119.43:4000/play/a0gu/index.m3u8
 http://190.11.225.124:5000/live/amc_hd/playlist.m3u8
 http://45.68.35.218:9000/play/a004/index.m3u8?hls
-http://181.119.108.43:9001/play/a0c6/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1326" , Cinemax
 ##EXTVLCOPT:network-caching=1000
@@ -243,34 +224,29 @@ http://200.229.147.142:8000/play/a04f/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://138.36.24.8:8000/play/a07n/index.m3u8
-http://181.119.108.43:9001/play/a0dh/index.m3u8
 http://187.245.231.226:8000/play/a0sk/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1330" , HBO
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0l2/index.m3u8
-http://181.119.108.43:9001/play/a054/index.m3u8
 
 #EXTINF:0 type="stream" channelId="935" , HBO2
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a00c/index.m3u8
-http://181.119.108.43:9001/play/a055/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2584" , HBO FAMILY
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://190.11.225.124:5000/live/hbo_family_hd/playlist.m3u8
 http://45.5.119.43:4000/play/a0l5/index.m3u8
-http://181.119.108.43:9001/play/a057/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2585" , HBO+
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://190.11.225.124:5000/live/hbo_plus_hd/playlist.m3u8
 http://45.5.119.43:4000/play/a0l4/index.m3u8 
-http://181.119.108.43:9001/play/a056/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2583" , HBO SIGNATURE
 ##EXTVLCOPT:network-caching=1000
@@ -307,26 +283,22 @@ http://45.5.119.43:4000/play/a0kt/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://200.115.96.66:4000/play/a032/index.m3u8
 http://45.5.119.43:4000/play/a0i5/index.m3u8
-http://181.119.108.43:9001/play/a0ct/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vd5-dOk6lZIhYiyD9wOjI54JpUf-JQKdjDhcObw7rg&s=10", Universal Crime HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.115.96.66:4000/play/a033/index.m3u8
 http://45.5.119.43:4000/play/a0i4/index.m3u8
-http://181.119.108.43:9001/play/a0cs/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGMUnN9JxMa4ticVyqjk4VuGww9hLdl0dEqCUxiPiCKg&s=10", Universal Premier HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=tru
 http://200.115.96.66:4000/play/a034/index.m3u8
-http://181.119.108.43:9001/play/a0cp/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScA9kqcJaOzH1_kHfRX-GCrVSY2UFHvx035ELs0Tvbgw&s=10", Universal Reality HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0i3/index.m3u8
-http://181.119.108.43:9001/play/a0cr/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxLopm-6pUub9GBorT6swxZLPsdvctogtVUg&usqp=CAU", CINE FAMILIAR HD
 ##EXTVLCOPT:network-caching=1000
@@ -362,7 +334,6 @@ http://207.230.11.18:1982/play/a0q1/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0cj/index.m3u8
-http://181.119.108.43:9001/play/a015/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1", GOLDEN PLUS
 
@@ -371,26 +342,22 @@ http://181.119.108.43:9001/play/a015/index.m3u8
 http://200.115.120.1:8000/play/ca037/index.m3u8
 http://45.171.64.30:2000/play/a08k/index.m3u8
 http://181.78.8.199:8000/play/a0ab/index.m3u8
-http://181.119.108.43:9001/play/a06t/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1963" ,GOLDEN PREMIER
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.229.147.142:8000/play/a00g/index.m3u8
 http://200.115.96.66:4000/play/a01r/index.m3u8
-http://181.119.108.43:9001/play/a04p/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1963" ,GOLDEN PREMIER2
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.229.147.142:8000/play/a00h/index.m3u8
-http://181.119.108.43:9001/play/a04q/index.m3u8
 
 #EXTINF:0 type="stream" channelId="310" , EL GOURMET HD
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.229.147.142:8000/play/a09d/index.m3u8
-http://181.119.108.43:9001/play/a0d7/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1244" , Food network
 ##EXTVLCOPT:network-caching=1000
@@ -407,7 +374,6 @@ http://168.228.44.241:9999/play/a02q/index.m3u8
 http://181.78.8.199:8000/play/a086/index.m3u8
 http://168.228.44.241:9999/play/a006/index.m3u8
 http://200.229.147.142:8000/play/a023/index.m3u8
-http://181.119.108.43:9001/play/a0cb/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1418" , HGTV
 ##EXTVLCOPT:network-caching=1000
@@ -419,14 +385,12 @@ http://168.228.44.241:9999/play/a03x/index.m3u8
 #EXTVLCOPT--http-reconnect=
 http://181.78.8.199:8000/play/a09a/index.m3u8
 http://168.228.44.241:9999/play/a026/index.m3u8
-http://181.119.108.43:9001/play/a0p7/index.m3u8
 
 #EXTINF:0 type="stream" channelId="59" , Discovery ID
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0ks/index.m3u8
 http://181.78.8.199:8000/play/a07j/index.m3u8
-http://181.119.108.43:9001/play/a0pb/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2724", Discovery H&H
 ##EXTVLCOPT:network-caching=1000
@@ -434,19 +398,16 @@ http://181.119.108.43:9001/play/a0pb/index.m3u8
 http://168.228.44.241:9999/play/a01s/index.m3u8
 http://181.78.8.199:8000/play/a071/index.m3u8
 http://45.5.119.43:4000/play/a0hw/index.m3u8
-http://181.119.108.43:9001/play/a0ck/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2839" , Discovery world
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0kp/index.m3u8
-http://181.119.108.43:9001/play/a0p8/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2558" , Discovery theater
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0hv/index.m3u8
-http://181.119.108.43:9001/play/a0cj/index.m3u8
 
 #EXTINF:0 type="stream" channelId="58" , Discovery science
 ##EXTVLCOPT:network-caching=1000
@@ -466,7 +427,6 @@ http://181.78.8.199:8000/play/a0a3/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0ia/index.m3u8
 http://181.78.8.199:8000/play/a0a5/index.m3u8
-http://181.119.108.43:9001/play/a016/index.m3u8
 
 #EXTINF:0 type="stream" channelId="240", ANIMAL PLANET HD
 ##EXTVLCOPT:network-caching=1000
@@ -474,7 +434,6 @@ http://181.119.108.43:9001/play/a016/index.m3u8
 http://45.5.119.43:4000/play/a0gq/index.m3u8
 http://168.228.44.241:9999/play/a025/index.m3u8
 http://181.78.8.199:8000/play/a0by/index.m3u8
-http://181.119.108.43:9001/play/a0c2/index.m3u8
 http://45.5.118.139:8000/play/a07u/index.m3u8
 
 #EXTINF:0 type="stream" channelId="56",NATIONAL GEOGRAPHIC
@@ -482,7 +441,6 @@ http://45.5.118.139:8000/play/a07u/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a093/index.m3u8
 http://45.5.119.43:4000/play/a0kk/index.m3u8
-http://181.119.108.43:9001/play/a0p4/index.m3u8
 http://45.5.118.139:8000/play/a0kk/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1",Love Nature HD
@@ -493,7 +451,6 @@ http://181.224.255.210:8001/play/a0sr/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0gk/index.m3u8
 http://181.78.8.199:8000/play/a0an/index.m3u8
-http://181.119.108.43:9001/play/a0pj/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1201", HISTORY 2
 ##EXTVLCOPT:network-caching=1000
@@ -501,10 +458,9 @@ http://181.119.108.43:9001/play/a0pj/index.m3u8
 http://45.5.119.43:4000/play/a0jp/index.m3u8
 http://45.171.64.30:2000/play/a00v/index.m3u8
 http://181.78.8.199:8000/play/a0ag/index.m3u8
-http://181.119.108.43:9001/play/a0ph/index.m3u8
 
 #EXTINF:-1 ,MTV HD
-http://181.119.108.43:9001/play/a0ex/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="",KPOP
 http://190.14.249.223:17032/play/a05f/index.m3u8
@@ -521,7 +477,6 @@ http://45.171.64.30:8800/play/a08h
 http://45.171.64.30:2000/play/a08h/index.m3u8
 http://190.0.247.38:8000/play/a020
 http://181.78.8.199:8000/play/a0g9/index.m3u8
-http://181.119.108.43:9001/play/a074/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrRE5R4iGc9XIDYeXiJxOQ_anlIDJ5WjjY9emSeEDd_w&s=10", Ultra 99.2
 https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/.m3u8
@@ -530,12 +485,12 @@ https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/.m3u8
 http://181.78.78.66:8000/play/a0e7
 http://190.0.247.38:8000/play/a022
 http://181.78.8.199:8000/play/a0g7/index.m3u8
-http://181.119.108.43:9001/play/a072/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="1964" , TELEHIT
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
-http://181.119.108.43:9001/play/a06y/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="2146" , TELERITMO
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
@@ -543,7 +498,6 @@ http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:0 type="stream" channelId="3750" , EXA TV
 http://200.229.147.142:8000/play/a03c/index.m3u8
 http://190.14.10.19:16000/play/a06j/index.m3u8
-http://181.119.108.43:9001/play/a0e4/index.m3u8
 http://45.5.119.43:4000/play/a0hk/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1",HTV
@@ -552,7 +506,6 @@ http://45.5.119.43:4000/play/a0hk/index.m3u8
 http://181.78.8.199:8000/play/a081/index.m3u8
 http://181.78.21.46:8009/play/a01m
 http://207.230.11.18:1982/play/a0qh/index.m3u8
-http://181.119.108.43:9001/play/a0g9/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1", Video Rola
 http://181.78.78.66:8000/play/a0e9
@@ -585,7 +538,6 @@ http://148.230.149.45:1021/play/a09e/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 http://148.230.149.45:1021/play/a06z/index.m3u8
-http://181.119.108.43:9001/play/a042/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1954" ,2 Las estrellas
 ##EXTVLCOPT:network-caching=1000
@@ -638,7 +590,6 @@ https://pubads.g.doubleclick.net/ssai/event/YHoOj51dSKCvBQOBG2OvLQ/master.m3u8
 http://45.171.64.30:2000/play/a08z/index.m3u8
 http://177.10.184.60:8002/play/a00o/index.m3u8
 http://148.230.149.45:1021/play/a072/index.m3u8
-http://181.119.108.43:9001/play/a06n/index.m3u8
 
 #EXTINF:0 type="stream" channelId="255",2 Azteca 7
 ##EXTVLCOPT:network-caching=1000
@@ -733,7 +684,7 @@ https://cdn.igocast.com/wkrp_channel1_hls/wkrp_channel1_profile1.m3u8
 http://190.11.225.124:5000/live/telemundo_hd/playlist.m3u8
 http://x3c1rsvw.ottclub.xyz/iptv/F5BM9GXMAPYBDK/1080/index.m3u8
 #EXTINF:-1 type="stream" channelId="1967" ,IXP 0.190 Telemundo Este 51 HD
-http://181.119.108.43:9001/play/a0qa/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="3779" ,1 Universo
 http://200.39.57.254:8008/play/a004/index.m3u8
@@ -744,7 +695,7 @@ http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
 
 
 #EXTINF:0 type="stream" channelId="134", DPELICULA
-http://181.119.108.43:9001/play/a06w/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="895", TCM
 http://45.5.119.43:4000/play/a0jw/index.m3u8
@@ -752,12 +703,12 @@ http://45.5.119.43:4000/play/a0jw/index.m3u8
 #EXTINF:0 type="stream" channelId="-1",COMEDY CENTRAL
 #EXTVLCOPT--http-reconnect=true
 http://200.115.120.1:8000/play/ca108/index.m3u8
-http://181.119.108.43:9001/play/a043/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1",Distrito Comedia
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
-http://181.119.108.43:9001/play/a073/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1", Unicable
 ##EXTVLCOPT:network-caching=1000
@@ -767,7 +718,7 @@ http://181.119.108.43:9001/play/a073/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", TLNovelas
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
-http://181.119.108.43:9001/play/a06u/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1",RCN
 http://181.78.8.199:8000/play/a0hx/index.m3u8
@@ -780,7 +731,7 @@ http://181.78.8.199:8000/play/a0hx/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://200.115.120.1:8000/play/ca017/index.m3u8
-http://181.119.108.43:9001/play/a0d4/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3LYB62YdcTrEcbJC26PoOlmLLqJ6eCNomp1EkDcSACA&s=10", TNT Novelas
 http://181.78.12.164:9000/play/a08y
@@ -790,7 +741,7 @@ http://168.228.44.241:9999/play/a03p/index.m3u8
 #EXTINF:0 type="stream" channelId="2686" , TNT Series HD
 #EXTVLCOPT--http-reconnect=true
 http://45.5.119.43:4000/play/a0km/index.m3u8
-http://181.119.108.43:9001/play/a0p6/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1",AZ CORAZÓN
 ##EXTVLCOPT:network-caching=1000
@@ -806,7 +757,7 @@ http://181.78.21.46:8009/play/a038
 #EXTINF:0 type="stream" channelId="-1", Kanal D HD
 http://8.243.126.131:8000/play/a0mn/index.m3u8
 http://138.36.24.8:8000/play/a09x/index.m3u8
-http://181.119.108.43:9001/play/a03x/index.m3u8
+
 
 #EXTINF:0 type="stream" channelId="-1", ANTENA 3
 ##EXTVLCOPT:network-caching=1000
@@ -816,7 +767,7 @@ http://181.119.108.43:9001/play/a03x/index.m3u8
 #EXTINF:0 type="stream" channelId="-1", A3 SERIES
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
-http://181.119.108.43:9001/play/a004/index.m3u8
+
 
 #EXTINF:-1 type="stream" channelId="-1" ,3ACINE
 http://200.115.120.1:8000/play/ca0101/index.m3u8
@@ -830,449 +781,6 @@ http://181.78.8.199:8000/play/a0hw/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" , Más Chic 
 http://200.115.120.1:8000/play/ca021/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8GutoKTaXWNMKP2WVXreidhKF2KEqJ9L6XjPSkRtZqQTL9YHe41xudc&s=10",1 Directv sport
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.210.3.64:8090/play/a0je/index.m3u8
-http://200.60.124.20:29000/play/a081/index.m3u8
-https://peaky.techcoder40.workers.dev/5981.m3u8
-http://8.243.126.131:8000/play/a05a/index.m3u8
-http://201.240.104.137:8000/play/a0aa/index.m3u8
-http://181.224.255.210:8001/play/a0s8/index.m3u8
-http://38.224.175.2:8000/play/a09o/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnRa20kEGAM6iBHayK5SfitDllKYs2Kd6Q9Sb4RtGNw&s=10",1 Directv sport2
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-https://peaky.techcoder40.workers.dev/5982.m3u8
-http://200.60.124.20:29000/play/a081/index.m3u8
-http://38.224.175.2:8000/play/a066/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRebWz0gUaBzK7N-JdqHh6LW66zII4C0y3ZSA&usqp=CAU",1 Directv sport +
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.224.175.2:8000/play/a011/index.m3u8
-#EXTINF:0 type="stream" channelId="4668", TNT Sports HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-
-
-#EXTINF:0 type="stream" channelId="4668", TNT Sports premium
-http://200.115.120.1:8000/play/ca040/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9iw3Lzx5CrDXWiBQEFdcEDJl92QYuitb7uy5j_sWMuQ&s", DAZN
-
-
-#EXTINF:0 type="stream" channelId="0" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUU8n9zaSIs6lik8P7dUtv25LaOw66JjUVxx54Q8Oe6A&s=10", SKY BUNDESLIGA
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://190.14.10.19:16000/play/a09u/index.m3u8
-http://181.78.106.127:9000/play/ca028/index.m3u8
-http://190.92.10.66:4000/play/a006/index.m3u8
-http://200.115.96.66:4000/play/a02a/index.m3u8
-
-
-#EXTINF:0 type="stream" channelId="0"  logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvj1EqW7JaMWLcCGyZmAWalwn_txT8Yz58LYa-rMSoIw&s=10", SKY LA LIGA
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.115.96.66:4000/play/a029/index.m3u8
-http://190.14.10.19:16000/play/a09u/index.m3u8
-http://45.5.118.152:8000/play/a08f/index.m3u8
-
-#EXTINF:0 type="stream" channelId="0"  logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshEJRSr7B8KdYFY119B1vMrL1uREd4M3SKLhhJpv4_A&s=10", Sky premier
-
-
-#EXTINF:0 type="stream" channelId="-1"  logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJx60t2KDnze-Pu7eJ4BJNhjSUv2P8V1hr5oGvckWCJg&s=10", Azteca Deportes HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.191.43.69:8000/play/a03z/index.m3u8
-
-#EXTINF:0 type="stream" channelId="3751"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdu-hYcOwP5Zl2CzY4WGnf8M1w6wja4PKduw&s", 1 Foxdeportes
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-https://peaky.techcoder40.workers.dev/5976.m3u8
-
-
-#EXTINF:0 type="stream" channelId="3751"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdu-hYcOwP5Zl2CzY4WGnf8M1w6wja4PKduw&s", 2 Foxdeportes
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.171.64.30:2000/play/a093/index.m3u8
-
-
-#EXTINF:0 type="stream" channelId="3751"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdu-hYcOwP5Zl2CzY4WGnf8M1w6wja4PKduw&s", 3 Foxdeportes
-http://200.58.64.244:9000/play/a015/index.m3u8
-http://23.237.104.106:8080/USA_FOX_DEPORTES/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyJNpyVqpkMUSMKXdX525olkDZxhTqglgUhVZpDTc65A&s",1 FSMX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-
-
-#EXTINF:0 type="stream" channelId="-1"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG8FI6IdSD5vUZW3noDfjFNAyWwpZBsvXCG1Xsv9H3VA&s=10",2 FSMX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.115.96.66:4000/play/a0jx/index.m3u8
-http://190.83.9.222:8000/play/ca006/index.m3u8
-#EXTINF:0 type="stream" logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHRTbeNDhHXQmYbl34AjXNluc6PugsG7MY336fqwqfqDo3-z9",3 FSMX
-http://200.115.120.1:8000/play/ca041/index.m3u8
-http://185.56.109.251/FoxSport/playlist.m3u8
-#EXTINF:0 type="stream" channelId="-1"logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA9XPAC1O4Usby8CDavAughMmo57uE6ZpQn9PqXkrbUQ&s=10",4 FSMX
-http://200.115.98.26:9000/play/a00w/index.m3u8
-
-#EXTINF:0 type="stream" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQos66roD2pXKNttBVYrKEnKfucwvRugx-9kA&usqp=CAU",1 FSM 2
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-
-
-#EXTINF:0 type="stream" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPZTeTB1uHMbOlifNMyc0AMuGfnXJ3BT8bk7NHfrAMQ&s=10",2 FSM 2
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.115.96.66:4000/play/a0h1/index.m3u8
-
-#EXTINF:0 type="stream" channelId="179",3 FSM 2
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.115.98.26:9000/play/a00x/index.m3u8
-
-#EXTINF:0 type="stream" channelId="179",4 FSM 2
-http://38.49.128.38:8000/play/a0oz/index.m3u8
-http://185.56.109.251/FoxSport2/playlist.m3u8
-
-#EXTINF:0 type="stream" channelId="180" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5GStPJQ8EvEFBFZGA4tLs4ikZlFBNTMLJh1DekOhopEbIt4KTX6dFv0s&s=10",1 FSM 3
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://24.152.53.3:8090/play/a011/index.m3u8
-http://185.56.109.251/FoxSport3/playlist.m3u8
-
-#EXTINF:0 type="stream" channelId="180",2 FSM 3
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://181.78.19.125:9096/play/a02a
-
-#EXTINF:0 type="stream" channelId="180",3 FSM 3
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.49.128.38:8000/play/a0ox/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCOYWf3mf9YGuHJunhSfEeLPrheVRgqyPbC37bZ9kYqr2AHWaodIE-8EY&s=10",1 FS PREMIUM
-http://nor1live.win/livehttpplay?channel_id=23054
-#EXTINF:0 type="stream" channelId="-1" logo="https://1.bp.blogspot.com/-p-jI0yvbH7U/XYZOVZWVWeI/AAAAAAAAA2c/0I_CL8iudoAY_r06ZDUZdrc8nvCdmviMQCLcBGAsYHQ/s1600/Fox_Sports_Premium%2B%25283%2529.png",2 FS PREMIUM
-http://200.58.64.244:9000/play/a01i/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://1.bp.blogspot.com/-p-jI0yvbH7U/XYZOVZWVWeI/AAAAAAAAA2c/0I_CL8iudoAY_r06ZDUZdrc8nvCdmviMQCLcBGAsYHQ/s1600/Fox_Sports_Premium%2B%25283%2529.png",3 FS PREMIUM
-http://45.5.118.139:8000/play/a06z/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://1.bp.blogspot.com/-p-jI0yvbH7U/XYZOVZWVWeI/AAAAAAAAA2c/0I_CL8iudoAY_r06ZDUZdrc8nvCdmviMQCLcBGAsYHQ/s1600/Fox_Sports_Premium%2B%25283%2529.png",4 FS PREMIUM
-http://190.14.10.19:16000/play/a09z/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://1.bp.blogspot.com/-p-jI0yvbH7U/XYZOVZWVWeI/AAAAAAAAA2c/0I_CL8iudoAY_r06ZDUZdrc8nvCdmviMQCLcBGAsYHQ/s1600/Fox_Sports_Premium%2B%25283%2529.png",5 FS PREMIUM
-http://187.245.231.226:8000/play/a0uy/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://1.bp.blogspot.com/-p-jI0yvbH7U/XYZOVZWVWeI/AAAAAAAAA2c/0I_CL8iudoAY_r06ZDUZdrc8nvCdmviMQCLcBGAsYHQ/s1600/Fox_Sports_Premium%2B%25283%2529.png",6 FS PREMIUM
-http://38.210.3.64:8090/play/a083/index.m3u8
-
-#EXTINF:0 type="stream" channelId="0" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMJeu6z3eROBlEWL6kw-6VQHWK5sDCjf98_SzcYY_cg&s=10", Fox sport
-http://181.13.252.102:8000/play/a07j/index.m3u8
-http://181.13.112.203:8100/play/a07j/index.m3u8
-http://200.60.124.20:29000/play/a0j9/index.m3u8
-http://200.4.195.66:8000/play/a009/index.m3u8
-#EXTINF:0 type="stream" channelId="0" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7wte1XZrncQ9VhIDObkpy5G11s1qPnPaQ8qblYdrsUA&s=10", Fox sport 2
-http://181.13.252.102:8000/play/a05c/index.m3u8
-http://181.13.112.203:8100/play/a05c/index.m3u8
-http://200.60.124.20:29000/play/a0m5/index.m3u8
-http://200.4.195.66:8000/play/a004/index.m3u8
-#EXTINF:0 type="stream" channelId="0" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG0VWZ0iJzNPofcXwtWwWfNS55QsKf-vamVKHfWIj3ZoqLtf6W6W9QvRLa&s", Fox sport 3
-http://181.13.252.102:8000/play/a02t/index.m3u8
-http://181.13.112.203:8100/play/a02t/index.m3u8
-http://200.60.124.20:29000/play/a0ku/index.m3u8
-http://200.4.195.66:8000/play/a008/index.m3u8
-
-#EXTINF:0 type="stream" channelId="3748" , Espndeportes
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.58.64.244:9000/play/a00i/index.m3u8
-
-#EXTINF:0 type="stream" channelId="3748" , Espndeportes
-https://tx3.nexgen.bz:4000/ESPN_DEPORTES/index.m3u8
-
-#EXTINF:0 tvg-id="ESPN.MX.mx" type="stream" channelId="2540",1 ESPN MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.5.119.43:4000/play/a052/index.m3u8
-
-#EXTINF:0 type="stream" channelId="2540",2 ESPN MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.186.105.214:8000/play/a02g/index.m3u8
-http://45.171.64.30:2000/play/a064/index.m3u8
-
-#EXTINF:0 type="stream" channelId="2540",3 ESPN MX
-http://38.52.182.224:8000/play/a0ce/index.m3u8
-
-#EXTINF:0 type="stream" channelId="344",1 ESPN 2 MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.186.105.214:8000/play/a02h/index.m3u8
-http://45.5.119.43:4000/play/a053/index.m3u8
-
-#EXTINF:0 type="stream" channelId="344",2 ESPN 2 MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://168.228.44.241:9999/play/a05a/index.m3u8
-http://45.171.64.30:2000/play/a03n/index.m3u8
-
-#EXTINF:0 type="stream" channelId="355",1 ESPN 3 MX
-##EXTVLCOPT:network-caching=1000
-http://45.5.119.43:4000/play/a054/index.m3u8
-http://38.52.182.224:8000/play/a0gf/index.m3u8
-
-#EXTINF:0 type="stream" channelId="355",2 ESPN 3 MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.186.105.214:8000/play/a01n/index.m3u8
-
-
-#EXTINF:0 type="stream" channelId="355",3 ESPN 3 MX
-http://38.52.182.224:8000/play/a0gg/index.m3u8
-
-#EXTINF:0 type="stream" channelId="1432" ,ESPN 4 MX
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.186.105.214:8000/play/a05v/index.m3u8
-http://168.228.44.241:9999/play/a00e/index.m3u8
-http://38.52.182.224:8000/play/a0gl/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://televvd.com/wp-content/uploads/2024/03/TODOS_2024_ESPN-5.png", ESPN 5 MX
-http://181.78.21.46:8009/play/a018
-http://45.5.119.43:4000/play/a0ix/index.m3u8
-http://168.228.44.241:9999/play/a002/index.m3u8
-http://38.52.182.224:8000/play/a0gr/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRksdCbT-OswapY0HghjWfnqmV_AR4k_FjSOaNw4EZ6A&s=10" , ESPN 6 MX
-http://181.78.21.46:8009/play/a019
-http://45.5.119.43:4000/play/a0kj/index.m3u8
-http://168.228.44.241:9999/play/a017/index.m3u8
-http://38.52.182.224:8000/play/a0ch/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGltL5iMTIEkx9oVH4DCNGqbfZXRXS46QjMr6y7VFwZQ&s=10", ESPN PREMIUM
-http://181.224.255.210:8001/play/a0pt/index.m3u8
-http://200.4.195.66:8000/play/a00f/index.m3u8
-
-#EXTINF:0 type="stream" channelId="287"  , Claro Sports HD
-#EXTVLCOPT--http-reconnect=true
-http://38.180.133.31:8000/play/a0yg/index.m3u8
-http://200.115.96.66:4000/play/a02k/index.m3u8
-http://200.92.227.238:8000/play/a0qe/index.m3u8
-http://181.119.108.43:9001/play/a050/index.m3u8
-http://38.52.182.224:8000/play/a0i3/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3J1jVyITUmH4aIw8J3Fy9K8Vd19V1cEQzDJMcQ-yG&s=10", Claro Sports 2 HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://45.5.119.43:4000/play/a0kz/index.m3u8
-http://45.68.35.218:9000/play/a03n/index.m3u8?hls
-http://181.119.108.43:9001/play/a051/index.m3u8
-http://38.52.182.224:8000/play/a0i4/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGaXVao0pMqYHe7SQw5d-MG4no2EbiPOkVIaqPO2IU1CR7Pza7Kwb-gFBB&s=10", Tigo Sports HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://190.14.1.214:40000/play/a09s
-http://45.5.119.43:4000/play/a02v/index.m3u8
-http://181.119.111.25:4000/play/a0f1/index.m3u8
-http://187.245.231.226:8000/play/a0og/index.m3u8
-
-#EXTINF:0 type="stream" channelId="1591", BEIN SPORTS Ñ
-https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
-https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
-http://200.59.188.3:8000/play/a0cm
-
-#EXTINF:0 type="stream" channelId="-1" logo= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsV6hU1Q9lwphMiZt0tm9pB2WK-9g8-FzABCy1ROYIVw&s=10",TD+ HD
-http://45.171.64.30:8800/play/a00p
-http://200.115.96.66:4000/play/a02i/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHThwBklNqNbichSst_sEKRDSu4EERFKJdb0_HKAFhyw&s=10",TD+2 HD
-http://45.171.64.30:8800/play/a00q
-http://45.5.118.152:8000/play/a0b4/index.m3u8
-http://200.115.96.66:4000/play/a02h/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1",CDO BASICO
-http://45.232.210.1:18000/play/a08x/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpf0Tzb8Upcwst-17lzZZaNLmi07bxy4XZDkXvDSSmA&s=10",CDO PREMIUM
-http://45.232.210.1:18000/play/a08a/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf6d6wOBMisCRTWqJ3pOJopg-KMudB27V29PHRUN_COw&s=10",ECFB
-http://goldtv.lat:80//live/JUF297LUY0/cta27playec/314939.ts
-#EXTINF:0 type="stream" channelId="1686", GOLTV
-http://goldtv.lat:80//live/JUF297LUY0/cta27playec/399380.ts
-
-#EXTINF:0 type="stream" channelId="1686" , Gol Peru HD
-
-
-#EXTINF:0 type="stream" channelId="3802", TYC SPORT
-#EXTVLCOPT--http-reconnect=true
-http://200.115.120.1:8000/play/ca043/index.m3u8
-http://200.60.124.20:29000/play/a0kt/index.m3u8
-http://200.4.195.66:8000/play/a007/index.m3u8
-http://168.228.44.241:9999/play/a02e/index.m3u8
-
-#EXTINF:0 type="stream" channelId="1367" , MOVISTAR LIGA
-http://200.115.120.1:8000/play/ca124/index.m3u8
-http://goldtv.lat:80//live/JUF297LUY0/cta27playec/306867.ts
-
-#EXTINF:0 type="stream" channelId="1367" , Movistar Deportes HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.60.124.20:29000/play/a0qg/index.m3u8
-http://38.210.3.64:8090/play/a0nr/index.m3u8
-http://38.199.4.105:9999/play/a0ob/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1",Win Sports 
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://181.78.21.46:8009/play/a02s
-http://redworld.pro:8880/diego@1736d/PGPc2dtkQ3sX/167739
-http://181.78.8.199:8000/play/a0ic/index.m3u8
-http://190.14.249.223:17032/play/a044/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1",Win Sports+
-##EXTVLCOPT:network-caching=1000 
-#EXTVLCOPT--http-reconnect=true
-http://45.184.87.142:8000/play/a04d
-http://181.78.19.125:9096/play/a021
-http://181.78.79.131:8000/play/a0n1
-http://181.78.8.199:8000/play/a0hz/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9V8Hc6ZO1A6gweWLrsJ1FqbmwfCgrqj_VK2Rmhci2OIwN9gnUZlVO-Q&s=10" , Latin America Sport
-http://45.171.64.30:8800/play/a027
-http://200.115.98.26:9000/play/a07v/index.m3u8
-http://190.14.10.19:16000/play/a05h/index.m3u8
-http://45.186.105.214:8000/play/a01p/index.m3u8
-http://187.245.231.226:8000/play/a0nd/index.m3u8
-
-#EXTINF:0 type="stream" channelId="227" , AYM SPORTS
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.49.128.38:8000/play/a0mk/index.m3u8
-
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnqguEdkIJZTRph59VVoIQKSjkAPEqggC2zXhkGWv-jgjtPT4a2B2bnaQ&s=10", ITV Deportes
-https://thm-it-roku.otteravision.com/thm/it/it.m3u8
-http://190.60.56.41:8000/play/a009/index.m3u8
-http://goldtv.lat:80//live/JUF297LUY0/cta27playec/404310.ts
-
-#EXTINF:0 type="stream" channelId="3628" , TVC DEPORTES HD
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://38.49.128.38:8000/play/a0mj/index.m3u8
-
-
-#EXTINF:0 type="stream" channelId="3628" , TVC DEPORTES 2 HD
-
-
-#EXTINF:0 type="stream" channelId="4665" , PX SPORTS
-##EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-http://200.115.96.66:4000/play/a0e0/index.m3u8
-http://45.5.119.24:8000/play/a048/index.m3u8
-http://200.115.98.26:9000/play/a07u/index.m3u8
-http://138.36.24.8:8000/play/a07i/index.m3u8
-http://187.245.231.226:8000/play/a0si/index.m3u8
-
-#EXTINF:-1 type="stream" channelid="-1" logo= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhixSY2IdFYJbDH92-BcONpPNLQMA1Dazt7C-8A_mvyA&s=10",adrenalina
-http://45.68.35.218:9000/play/a03p/index.m3u8?hls
-
-#EXTINF:-1 type="stream" channelid="-1" logo= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdXFN7TO9cfhjwXQ7NHTVQOA2c67iLhqB3LKlN4_Ngw&s=10", FOXONE
-http://45.171.64.30:8800/play/a05y
-http://181.119.108.43:9001/play/a075/index.m3u8
-#EXTINF:-1 type="stream" channelid="-1" logo= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5dfnqJ0_v08rIdqVVNfdlOse3be8X10J9wfZncvMh6A&s=10",FOXONE
-
-#EXTINF:-1 ,0.130VFOX+ GT
-http://181.119.108.43:9001/play/a0q4/index.m3u8
-#EXTINF:-1 ,1.103 FOX + CR HD
-http://181.119.108.43:9001/play/a0nd/index.m3u8
-#EXTINF:-1 ,1.103 FOX ESA HD
-http://181.119.108.43:9001/play/a0ng/index.m3u8
-#EXTINF:-1 ,1.103 FOX GUA HD
-http://181.119.108.43:9001/play/a0n8/index.m3u8
-#EXTINF:-1 ,1.180 FOX CR HD
-http://181.119.108.43:9001/play/a0nc/index.m3u8
-#EXTINF:-1 ,FOX ESA
-http://181.119.108.43:9001/play/a0nj/index.m3u8
-#EXTINF:-1 ,FOX GUA
-http://181.119.108.43:9001/play/a0ni/index.m3u8
-#EXTINF:-1 ,FOX HND
-http://181.119.108.43:9001/play/a0nh/index.m3u8
-#EXTINF:-1 ,FOX HND HD
-http://181.119.108.43:9001/play/a0ne/index.m3u8
-#EXTINF:-1 ,FOX NIC
-http://181.119.108.43:9001/play/a0q8/index.m3u8
-#EXTINF:-1 ,FOX NIC HD
-http://181.119.108.43:9001/play/a0q9/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",1 TUDN HD (MX)
-http://181.119.108.43:9001/play/a0jz/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",2 TUDN HD (MX)
-http://200.115.120.1:8000/play/ca039/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",3 TUDN HD (MX)
-http://45.186.105.214:8000/play/a05r/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",4 TUDN HD (MX)
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",5 TUDN HD (MX)
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",6 TUDN HD (MX)
-http://190.14.10.19:16000/play/a09v/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",7 TUDN HD (MX)
-http://187.245.231.226:8000/play/a0ut/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",8 TUDN HD (MX)
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",9 TUDN HD (MX)
-http://24.152.53.3:8090/play/a012/index.m3u8
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",1 TUDN HD (US)
-
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",2 TUDN HD (US)
-http://tvmate.icu:8080/triniyoung891@yahoo.com/p4hgv3f3tn/11885
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",3 TUDN HD (US)
-http://181.119.108.43:9001/play/a06z/index.m3u8
-#EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2q40cMipBasbpTdCGTMVRmKZJyoK7qdCKw&usqp=CAU",4 TUDN HD (US)
-
-#EXTINF:-1 tvg-id="vixpremiumdeportes1.us" tvg-name="ViX Premium Deportes 01" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 01
-http://www.1play.cool:25461/2147807636/33de96f6e3/177161
-#EXTINF:-1 tvg-id="vixpremiumdeportes2.us" tvg-name="ViX Premium Deportes 02" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 02
-http://www.1play.cool:25461/2147807636/33de96f6e3/177162
-#EXTINF:-1 tvg-id="vixpremiumdeportes3.us" tvg-name="ViX Premium Deportes 03" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 03
-http://www.1play.cool:25461/2147807636/33de96f6e3/177163
-#EXTINF:-1 tvg-id="vixpremiumdeportes4.us" tvg-name="ViX Premium Deportes 04" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 04
-http://www.1play.cool:25461/2147807636/33de96f6e3/177164
-#EXTINF:-1 tvg-id="vixpremiumdeportes5.us" tvg-name="ViX Premium Deportes 05" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 05
-http://www.1play.cool:25461/2147807636/33de96f6e3/177165
-#EXTINF:-1 tvg-id="vixpremiumdeportes7.us" tvg-name="ViX Premium Deportes 07" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 07
-http://www.1play.cool:25461/2147807636/33de96f6e3/177166
-#EXTINF:-1 tvg-id="vixpremiumdeportes8.us" tvg-name="ViX Premium Deportes 08" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 08
-http://www.1play.cool:25461/2147807636/33de96f6e3/177167
-#EXTINF:-1 tvg-id="vixpremiumdeportes9.us" tvg-name="ViX Premium Deportes 09" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 09
-http://www.1play.cool:25461/2147807636/33de96f6e3/177168
-#EXTINF:-1 tvg-id="vixpremiumdeportes10.us" tvg-name="ViX Premium Deportes 10" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 10
-http://www.1play.cool:25461/2147807636/33de96f6e3/177169
-#EXTINF:-1 tvg-id="vixpremiumdeportes11.us" tvg-name="ViX Premium Deportes 11" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 11
-http://www.1play.cool:25461/2147807636/33de96f6e3/177170
-#EXTINF:-1 tvg-id="vixpremiumdeportes12.us" tvg-name="ViX Premium Deportes 12" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 12
-http://www.1play.cool:25461/2147807636/33de96f6e3/177171
-#EXTINF:-1 tvg-id="vixpremiumdeportes13.us" tvg-name="ViX Premium Deportes 13" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 13
-http://www.1play.cool:25461/2147807636/33de96f6e3/177172
-#EXTINF:-1 tvg-id="vixpremiumdeportes14.us" tvg-name="ViX Premium Deportes 14" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 14
-http://www.1play.cool:25461/2147807636/33de96f6e3/177173
-#EXTINF:-1 tvg-id="vixpremiumdeportes15.us" tvg-name="ViX Premium Deportes 15" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 15
-http://www.1play.cool:25461/2147807636/33de96f6e3/177174
-#EXTINF:-1 tvg-id="vixpremiumdeportes16.us" tvg-name="ViX Premium Deportes 16" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 16
-http://www.1play.cool:25461/2147807636/33de96f6e3/177175
-#EXTINF:-1 tvg-id="vixpremiumdeportes17.us" tvg-name="ViX Premium Deportes 17" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 17
-http://www.1play.cool:25461/2147807636/33de96f6e3/177176
-#EXTINF:-1 tvg-id="vixpremiumdeportes18.us" tvg-name="ViX Premium Deportes 18" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 18
-http://www.1play.cool:25461/2147807636/33de96f6e3/177177
-#EXTINF:-1 tvg-id="eurosport1.us" tvg-name="ViX Premium Deportes 19" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 19
-http://www.1play.cool:25461/2147807636/33de96f6e3/177178
-#EXTINF:-1 tvg-id="eurosport1.us" tvg-name="ViX Premium Deportes 20" tvg-logo="http://213.145.87.11/Logos/vixpremium.png" ,ViX Premium Deportes 20
-http://www.1play.cool:25461/2147807636/33de96f6e3/177179
-
-
 
 
 
