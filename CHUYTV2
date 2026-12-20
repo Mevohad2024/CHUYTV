@@ -26,6 +26,7 @@ http://45.173.201.51:4000/play/a0m5/index.m3u8
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrw1mQ8vXSSXsSZe7YgoJxySqUmJvG-YWt96nRYTFM1yvn7vZ" , Canal infantil
 http://181.78.8.199:8000/play/a09o/index.m3u8
 http://209.61.12.132:9000/play/a02y/index.m3u8
+http://181.78.14.26:4000/play/a048/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR09wW9bnRftHgTNzhjj7JPNifepZbxJOvWXVwlHnI9nA&s=10" , MaxAnime
 http://181.78.50.91:8000/play/a011/index.m3u8
@@ -60,6 +61,7 @@ http://186.33.24.156:8000/play/a0e7/index.m3u8?hls
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a084/index.m3u8
+http://181.78.14.26:4000/play/a073/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2720" , Disney Channel HD
 ##EXTVLCOPT:network-caching=1000
@@ -67,6 +69,7 @@ http://181.78.8.199:8000/play/a084/index.m3u8
 http://181.78.12.119:16123/play/ch03/index.m3u8
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 http://186.33.24.156:8000/play/a0ec/index.m3u8?hls
+http://181.78.14.26:4000/play/a010/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2639" , Tooncast
 ##EXTVLCOPT:network-caching=1000
@@ -80,6 +83,7 @@ http://181.78.8.199:8000/play/a09g/index.m3u8
 http://200.229.147.142:8000/play/a05d/index.m3u8
 http://141.136.61.2:8000/play/a0cd/index.m3u8
 http://138.59.177.78:9999/play/a00m/index.m3u8
+http://181.78.14.26:4000/play/a047/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1",PASIONES
 http://186.33.0.101:4430/play/pasioneshd/index.m3u8
@@ -113,6 +117,7 @@ http://187.245.231.226:8000/play/a0lq/index.m3u8
 http://181.78.8.199:8000/play/a0ai/index.m3u8
 http://45.173.201.51:4000/play/a0hc/index.m3u8
 http://186.33.0.101:4430/play/ch72/index.m3u8
+http://181.78.14.26:4000/play/a0ao/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvGX3fYuKig6aO_6RqlX5_jtJ7MWJhT0d_hLNyUnWdGt9uN5nzA-f42MV&s=10", STAR CHANNEL HD
 ##EXTVLCOPT:network-caching=1000
@@ -165,6 +170,7 @@ http://190.11.225.124:5000/live/sony_hd/playlist.m3u8
 http://200.229.147.142:8000/play/a03f/index.m3u8
 http://181.78.8.199:8000/play/a0e6/index.m3u8
 http://186.33.24.156:8000/play/a0gd/index.m3u8?hls
+http://181.78.14.26:4000/play/a0al/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS223-DIhaIa7QhQgiLlAkcJI4cyyJ-myCFwKNFTc3p5g&s=10", Sony Cine
 http://200.4.195.66:8000/play/a00d/index.m3u8
@@ -175,6 +181,7 @@ http://200.4.195.66:8000/play/a00d/index.m3u8
 http://45.5.119.43:4000/play/a03s/index.m3u8
 http://181.78.8.199:8000/play/a0e7/index.m3u8
 http://200.60.124.20:29000/play/a0md/index.m3u8
+http://181.78.14.26:4000/play/a0am/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2557" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRySya_l85w-lsa3DABk4A6723lA1E88XNylC7Qx2_CvFUZpvDshuouYp_d&s=10", WARNER
 ##EXTVLCOPT:network-caching=1000
@@ -410,7 +417,7 @@ http://181.78.8.199:8000/play/a0a3/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://186.33.0.101:4430/play/discoveryturbo/index.m3u8
 http://181.78.8.199:8000/play/a0a5/index.m3u8
-
+http://181.78.14.26:4000/play/a02z/index.m3u8
 
 #EXTINF:0 type="stream" channelId="240", ANIMAL PLANET HD
 ##EXTVLCOPT:network-caching=1000
