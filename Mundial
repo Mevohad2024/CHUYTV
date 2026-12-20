@@ -72,6 +72,8 @@ http://181.119.215.61:8000/play/a07v/index.m3u8
 http://181.78.106.127:5000/play/a00d/index.m3u8
 #EXTINF:-1,FOX 1 MUNDIAL
 http://168.228.44.241:9997/play/a066/index.m3u8
+EXTINF:-1,FOX+ HD
+http://186.33.57.100:8000/play/a1t9/index.m3u8
 #EXTINF:-1,FOX + PREMIER LIGA
 http://190.61.101.11:7050/play/a08w/index.m3u8
 #EXTINF:-1,Tigo A
@@ -109,7 +111,7 @@ http://201.207.54.159:8000/play/a0ar/index.m3u8
 #EXTINF:-1,FOX A
 http://181.78.106.127:5000/play/a00b/index.m3u8
 #EXTINF:-1,FOX B
-http://168.228.44.241:9997/play/a054/index.m3u8
+http://186.33.57.100:8000/play/a2oo/index.m3u8
 #EXTINF:-1,FOX C
 https://streaming.onnethn.com/FOX/playlist.m3u8
 #EXTINF:-1,FOX D
@@ -120,6 +122,8 @@ http://45.228.234.62:8000/play/a05i/index.m3u8
 http://201.207.54.159:8000/play/a07b/index.m3u8
 #EXTINF:-1,FOX G
 http://181.119.215.61:8000/play/a08a/index.m3u8
+#EXTINF:-1,FOX H
+http://168.228.44.241:9997/play/a054/index.m3u8
 
 #EXTINF:-1,FOX NIC A
 http://201.207.54.159:8000/play/a0c3/index.m3u8
