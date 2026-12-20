@@ -15,6 +15,7 @@ http://cord-cutter.net:8080/wY96uK/850378/120691
 #EXTINF:0 type="stream" tvg-name="butme HD" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6aCcJiTkwseNCO4DNjw-29tSKJIMAiFdiPA&usqp=CAU", BITME HD
 http://181.78.8.199:8000/play/a0ga/index.m3u8
 http://190.60.41.52:25000/play/a02m/index.m3u8
+https://cdnbarinas.tvzamora.com/bitme/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2505", DISCOVERY KIDS HD 
 http://181.78.8.199:8000/play/a070/index.m3u8
@@ -47,7 +48,7 @@ http://186.33.0.101:4430/play/nickelodeon/index.m3u8
 ##EXTVLCOPT:network-caching=1000
 #EXTVLCOPT--http-reconnect=true
 http://181.78.8.199:8000/play/a0i5/index.m3u8
-
+https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1",CARTOON NETWORK
 http://181.78.8.199:8000/play/a095/index.m3u8
@@ -82,6 +83,7 @@ http://181.78.14.26:4000/play/a010/index.m3u8
 #EXTVLCOPT--http-reconnect=true
 http://190.14.10.19:16000/play/a066/index.m3u8
 http://181.78.8.199:8000/play/a09g/index.m3u8
+https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 
 #EXTINF:0 type="stream" channelId="-1" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRMZbaKfAlf8qyUXbqTRqhRPZcFvqap1kJgw&usqp=CAU", DreamWorks HD
 ##EXTVLCOPT:network-caching=1000
