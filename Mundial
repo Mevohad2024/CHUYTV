@@ -2,7 +2,7 @@
 
 
 #EXTINF:-1 ,SKY SPORTS
-http://45.228.234.9:8000/play/a06b/index.m3u8
+http://181.78.106.127:5000/play/a00k/index.m3u8
 #EXTINF:-1,Telemundo A
 http://190.197.41.183/TELEMUNDO/index.m3u8
 #EXTINF:-1,Telemundo B
@@ -19,22 +19,24 @@ http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 ,IMAGEN HD
 http://miotv.cc:8080/TDRJdFE5Sit2VkI2aC9Da3VMdWFFT001M3YyMDI0aWRxZVdieDcydVRFVT0
 #EXTINF:11,Azteca 7 A
-http://45.238.141.222:8000/play/a0od/index.m3u8?filter=all
+http://181.78.106.127:5000/play/ca023/index.m3u8
 #EXTINF:-1,AZTECA 7 B
 http://181.78.106.127:5000/play/ca023/index.m3u8
 #EXTINF:-1,AZTECA 7 C
 http://45.238.141.222:8000/play/a0od/index.m3u8
 #EXTINF:-1 ,Azteca 7 D
 http://181.119.215.61:8000/play/a07s/index.m3u8
+#EXTINF:-1 ,Azteca 7 F
+http://45.238.141.222:8000/play/a0od/index.m3u8?filter=all
 
 #EXTINF:-1,Canal 5 A
-http://181.119.215.61:8000/play/a087/index.m3u8
+http://181.78.106.127:5000/play/ca012/index.m3u8
 #EXTINF:-1 ,CANAL 5 B
 http://45.228.234.9:8000/play/a03z/index.m3u8
 #EXTINF:-1,CANAL 5 C
 http://132.255.210.69:8000/play/a06e/index.m3u8
 #EXTINF:-1,CANAL 5 D
-http://181.78.106.127:5000/play/ca012/index.m3u8
+http://181.119.215.61:8000/play/a087/index.m3u8
 #EXTINF:-1,CANAL 5 E
 http://190.61.101.11:7050/play/a098/index.m3u8
 #EXTINF:0,canal 5 F
@@ -91,6 +93,8 @@ http://168.228.44.241:9997/play/a053/index.m3u8
 http://45.5.118.152:8000/play/a0dh/index.m3u8
 #EXTINF:-1,FOX GUA F
 http://190.14.10.19:16000/play/a0a2/index.m3u8
+#EXTINF:-1,FOX GUA G
+http://181.78.106.127:5000/play/a00a/index.m3u8
 
 #EXTINF:-1,FOX ESA A
 http://38.225.117.1:9005/play/a02b/index.m3u8
@@ -103,7 +107,7 @@ http://201.207.54.159:8000/play/a0ar/index.m3u8
 http://201.207.54.159:8000/play/a0ar/index.m3u8
 
 #EXTINF:-1,FOX A
-http://181.119.215.61:8000/play/a08a/index.m3u8
+http://181.78.106.127:5000/play/a00b/index.m3u8
 #EXTINF:-1,FOX B
 http://168.228.44.241:9997/play/a054/index.m3u8
 #EXTINF:-1,FOX C
@@ -114,6 +118,8 @@ http://38.159.227.214:8000/play/a038
 http://45.228.234.62:8000/play/a05i/index.m3u8
 #EXTINF:-1,FOX F
 http://201.207.54.159:8000/play/a07b/index.m3u8
+#EXTINF:-1,FOX G
+http://181.119.215.61:8000/play/a08a/index.m3u8
 
 #EXTINF:-1,FOX NIC A
 http://201.207.54.159:8000/play/a0c3/index.m3u8
@@ -134,6 +140,7 @@ http://181.119.215.61:8000/play/a088/index.m3u8
 http://168.228.44.241:9997/play/a052/index.m3u8
 #EXTINF:-1,FOX CR D
 http://201.207.54.159:8000/play/a0as/index.m3u8
+
 
 #EXTINF:-1,FUTV HD CR
 http://201.207.54.159:8000/play/a090/index.m3u8
