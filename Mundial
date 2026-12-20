@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1 ,NacionDeportes Premium
+http://186.33.57.100:8000/play/a2dt/index.m3u8
 #EXTINF:-1 ,SKY SPORTS
 http://181.78.106.127:5000/play/a00k/index.m3u8
 #EXTINF:-1,Telemundo A
