@@ -152,6 +152,8 @@ https://streaming.onnethn.com/ESPN3_HD/playlist.m3u8
 https://streaming.onnethn.com/ESPN_4/playlist.m3u8
 
 
+#EXTINF:-1,DS SPORTS URUGUAY PREMIU
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1,Dspots
 http://38.190.100.202:8000/play/a05n
 #EXTINF:-1,00 - DirecTV Sports
