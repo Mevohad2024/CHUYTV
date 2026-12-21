@@ -1,4 +1,24 @@
 #EXTM3U
+
+
+#EXTINF:-1,Eleven Sports 1 4K
+http://45.65.112.49:8000/play/a0bt
+#EXTINF:-1,FTV UHD
+http://45.65.112.49:8000/play/a0n8
+#EXTINF:-1,Ama la naturaleza 4K
+http://45.65.112.49:8000/play/a0n9
+#EXTINF:-1,Museo 4K
+http://45.65.112.49:8000/play/a0gn
+#EXTINF:-1, MyZen 4K
+http://45.65.112.49:8000/play/a0go
+#EXTINF:-1,Nasa TV UHD
+http://45.65.112.49:8000/play/a0gl
+#EXTINF:0,Ultra HD Cinema 4K
+https://m3u-editor.com/serve/2765c840-2800-11ef-babb-573a928f419e/1183082933
+#EXTINF:0,NASA TV 4K
+https://m3u-editor.com/serve/2765c840-2800-11ef-babb-573a928f419e/1183083759
+#EXTINF:-1,#EXTINF:0,Love Nature-4K
+https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
 #EXTINF:-1,IZZI
 24 HRS SD | Ecatepec|https://136.176.74.162:443/stream/1/index.m3u8
 #EXTINF:-1,IZZI
