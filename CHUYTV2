@@ -16,6 +16,7 @@ http://cord-cutter.net:8080/wY96uK/850378/120691
 http://181.78.8.199:8000/play/a0ga/index.m3u8
 http://190.60.41.52:25000/play/a02m/index.m3u8
 https://cdnbarinas.tvzamora.com/bitme/index.m3u8
+https://136.176.74.162:443/stream/39/index.m3u8
 
 #EXTINF:0 type="stream" channelId="2505", DISCOVERY KIDS HD 
 http://181.78.8.199:8000/play/a070/index.m3u8
@@ -54,6 +55,7 @@ https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 http://181.78.8.199:8000/play/a095/index.m3u8
 http://186.33.0.101:4430/play/cartoonnetworkhd/index.m3u8
 http://190.60.41.52:25000/play/a006/index.m3u8
+https://136.176.74.162:443/stream/38/index.m3u8
 
 #EXTINF:0 type="stream" channelId="1305" , CARTOONITO
 ##EXTVLCOPT:network-caching=1000
@@ -63,6 +65,7 @@ http://45.171.64.30:8800/play/a03u
 http://181.78.8.199:8000/play/a09f/index.m3u8
 http://186.33.24.156:8000/play/a0e7/index.m3u8?hls
 http://190.60.41.52:25000/play/a04v/index.m3u8
+https://136.176.74.162:443/stream/39/index.m3u8
 
 #EXTINF:0 type="stream" channelId="3331" , DISNEY JUNIOR HD
 ##EXTVLCOPT:network-caching=1000
