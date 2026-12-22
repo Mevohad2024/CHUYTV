@@ -45,6 +45,8 @@ https://136.176.74.162:443/stream/153/index.m3u8
 https://136.176.74.162:443/stream/80/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Beisbol Latino HD
 https://136.176.74.162:443/stream/24/index.m3u8
+#EXTINF:-1,NFL HD
+https://136.176.74.162:443/stream/132/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Golf Channel HD
 https://136.176.74.162:443/stream/98/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Adrenalina HD
@@ -113,6 +115,8 @@ https://136.176.74.162:443/stream/160/index.m3u8
 https://136.176.74.162:443/stream/156/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Sony Movies HD
 https://136.176.74.162:443/stream/157/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",TNT HD
+https://136.176.74.162:443/stream/164/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO 2 HD
 https://136.176.74.162:443/stream/100/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Family HD
@@ -146,6 +150,8 @@ https://136.176.74.162:443/stream/8/index.m3u8
 https://136.176.74.162:443/stream/10/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",FX HD
 https://136.176.74.162:443/stream/86/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Lifetime HD
+https://136.176.74.162:443/stream/122/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Animal Planet HD
 https://136.176.74.162:443/stream/13/index.m3u8
@@ -190,6 +196,8 @@ https://136.176.74.162:443/stream/125/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
 https://136.176.74.162:443/stream/22/index.m3u8
+#EXTINF:-1,MTV HD
+https://136.176.74.162:443/stream/124/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="COMEDIA",Adultswim HD 
 https://136.176.74.162:443/stream/12/index.m3u8
@@ -232,15 +240,6 @@ https://136.176.74.162:443/stream/77/index.m3u8
 https://136.176.74.162:443/stream/81/index.m3u8
 #EXTINF:-1,France 24 HD
 https://136.176.74.162:443/stream/91/index.m3u8
-
-#EXTINF:-1,Lifetime HD
-https://136.176.74.162:443/stream/122/index.m3u8
-#EXTINF:-1,MTV HD
-https://136.176.74.162:443/stream/124/index.m3u8
-
-
-#EXTINF:-1,NFL HD
-https://136.176.74.162:443/stream/132/index.m3u8
 #EXTINF:-1,NHK HD
 https://136.176.74.162:443/stream/133/index.m3u8
 
@@ -262,8 +261,7 @@ https://136.176.74.162:443/stream/145/index.m3u8
 https://136.176.74.162:443/stream/162/index.m3u8
 #EXTINF:-1,TLC HD
 https://136.176.74.162:443/stream/163/index.m3u8
-#EXTINF:-1,TNT HD
-https://136.176.74.162:443/stream/164/index.m3u8
+
 #EXTINF:-1,TNT Novelas HD
 https://136.176.74.162:443/stream/165/index.m3u8
 #EXTINF:-1,TNT Series HD
