@@ -21,15 +21,28 @@ https://136.176.74.162:443/stream/24/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Azteca 1 HD
 https://136.176.74.162:443/stream/16/index.m3u8
+#EXTINF:-1,Canal 5 HD
+https://136.176.74.162:443/stream/32/index.m3u8
+#EXTINF:-1,Canal 6 Plus HD
+https://136.176.74.162:443/stream/34/index.m3u8
+#EXTINF:-1,Canal 9 HD
+https://136.176.74.162:443/stream/35/index.m3u8
 
-#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",Dream Works HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Dream Works HD
 https://136.176.74.162:443/stream/66/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",BIT ME HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",BIT ME HD
 https://136.176.74.162:443/stream/20/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",Baby TV SD
+#EXTINF:-1,Cartoon Network HD
+https://136.176.74.162:443/stream/38/index.m3u8
+#EXTINF:-1,Cartoonito HD
+https://136.176.74.162:443/stream/39/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Baby TV SD
 https://136.176.74.162:443/stream/21/index.m3u8
+#EXTINF:-1,Discovery Kids HD
+https://136.176.74.162:443/stream/57/index.m3u8
 
-
+#EXTINF:-1,Cinecanal HD
+https://136.176.74.162:443/stream/40/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC HD
 https://136.176.74.162:443/stream/6/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC Series HD 
@@ -39,68 +52,9 @@ https://136.176.74.162:443/stream/8/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",A&E HD 
 https://136.176.74.162:443/stream/10/index.m3u8
 
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Animal Planet HD
 https://136.176.74.162:443/stream/13/index.m3u8
-
-
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",Antena 3 HD
-https://136.176.74.162:443/stream/14/index.m3u8
-#EXTINF:-1  ,Atres Series HD
-https://136.176.74.162:443/stream/15/index.m3u8
-
-#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="MUSICA",Bandamax HD
-https://136.176.74.162:443/stream/22/index.m3u8
-
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",24 HRS SD 
-https://136.176.74.162:443/stream/1/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",AL Jazeera HD
-https://136.176.74.162:443/stream/5/index.m3u8
-
-
-
-
-#EXTINF:-1  #EXTINF:0 type="stream" channelId="-1" logo="",Adultswim HD 
-https://136.176.74.162:443/stream/12/index.m3u8
-
-
-
-#EXTINF:-1,BBC News HD
-https://136.176.74.162:443/stream/19/index.m3u8
-
-
-
-#EXTINF:-1,CNN EN Espanol SD
-https://136.176.74.162:443/stream/25/index.m3u8
-#EXTINF:-1,CNN HD
-https://136.176.74.162:443/stream/26/index.m3u8
-#EXTINF:-1,CV Shopping SD
-https://136.176.74.162:443/stream/27/index.m3u8
-#EXTINF:-1,Canal 5 HD
-https://136.176.74.162:443/stream/32/index.m3u8
-#EXTINF:-1,Canal 6 Plus HD
-https://136.176.74.162:443/stream/34/index.m3u8
-#EXTINF:-1,Canal 9 HD
-https://136.176.74.162:443/stream/35/index.m3u8
-#EXTINF:-1,Cartoon Network HD
-https://136.176.74.162:443/stream/38/index.m3u8
-#EXTINF:-1,Cartoonito HD
-https://136.176.74.162:443/stream/39/index.m3u8
-#EXTINF:-1,Cinecanal HD
-https://136.176.74.162:443/stream/40/index.m3u8
-#EXTINF:-1,Clan HD
-https://136.176.74.162:443/stream/42/index.m3u8
-#EXTINF:-1,Cnbc HD
-https://136.176.74.162:443/stream/43/index.m3u8
-#EXTINF:-1,Cnni SD
-https://136.176.74.162:443/stream/44/index.m3u8
-#EXTINF:-1,Comedy Central HD
-https://136.176.74.162:443/stream/46/index.m3u8
-#EXTINF:-1,Curiosity HD
-https://136.176.74.162:443/stream/48/index.m3u8
-#EXTINF:-1,DE Pelicula HD
-https://136.176.74.162:443/stream/49/index.m3u8
-#EXTINF:-1,DE Pelicula SD
-https://136.176.74.162:443/stream/50/index.m3u8
 #EXTINF:-1,Discovery Channel HD
 https://136.176.74.162:443/stream/53/index.m3u8
 #EXTINF:-1,Discovery Home AND Garden HD
@@ -109,8 +63,8 @@ https://136.176.74.162:443/stream/54/index.m3u8
 https://136.176.74.162:443/stream/55/index.m3u8
 #EXTINF:-1,Discovery ID HD
 https://136.176.74.162:443/stream/56/index.m3u8
-#EXTINF:-1,Discovery Kids HD
-https://136.176.74.162:443/stream/57/index.m3u8
+#EXTINF:-1,Curiosity HD
+https://136.176.74.162:443/stream/48/index.m3u8
 #EXTINF:-1,Discovery Science HD
 https://136.176.74.162:443/stream/58/index.m3u8
 #EXTINF:-1,Discovery Theater HD
@@ -121,6 +75,52 @@ https://136.176.74.162:443/stream/60/index.m3u8
 https://136.176.74.162:443/stream/61/index.m3u8
 #EXTINF:-1,Disney Channel HD
 https://136.176.74.162:443/stream/62/index.m3u8
+
+
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",Antena 3 HD
+https://136.176.74.162:443/stream/14/index.m3u8
+#EXTINF:-1  ,Atres Series HD
+https://136.176.74.162:443/stream/15/index.m3u8
+#EXTINF:-1,DE Pelicula HD
+https://136.176.74.162:443/stream/49/index.m3u8
+#EXTINF:-1,DE Pelicula SD
+https://136.176.74.162:443/stream/50/index.m3u8
+
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
+https://136.176.74.162:443/stream/22/index.m3u8
+
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="COMEDIA",Adultswim HD 
+https://136.176.74.162:443/stream/12/index.m3u8
+#EXTINF:-1,Comedy Central HD
+https://136.176.74.162:443/stream/46/index.m3u8
+
+
+
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",24 HRS SD 
+https://136.176.74.162:443/stream/1/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",AL Jazeera HD
+https://136.176.74.162:443/stream/5/index.m3u8
+#EXTINF:-1,BBC News HD
+https://136.176.74.162:443/stream/19/index.m3u8
+#EXTINF:-1,CNN EN Espanol SD
+https://136.176.74.162:443/stream/25/index.m3u8
+#EXTINF:-1,CNN HD
+https://136.176.74.162:443/stream/26/index.m3u8
+#EXTINF:-1,CV Shopping SD
+https://136.176.74.162:443/stream/27/index.m3u8
+
+
+
+#EXTINF:-1,Clan HD
+https://136.176.74.162:443/stream/42/index.m3u8
+#EXTINF:-1,Cnbc HD
+https://136.176.74.162:443/stream/43/index.m3u8
+#EXTINF:-1,Cnni SD
+https://136.176.74.162:443/stream/44/index.m3u8
+
+
+
+
 #EXTINF:-1,Distrito Comedia HD
 https://136.176.74.162:443/stream/64/index.m3u8
 #EXTINF:-1,Dogtv SD
