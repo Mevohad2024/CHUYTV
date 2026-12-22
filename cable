@@ -387,11 +387,11 @@ https://136.176.74.162:443/stream/265/index.m3u8
 http://136.176.74.162:80/stream/1/index.ts
 #EXTINF:-1,AL Jazeera HD
 http://136.176.74.162:80/stream/5/index.ts
-#EXTINF:-1,Channel 6
+#EXTINF:-1,AMC
 http://136.176.74.162:80/stream/6/index.ts
-#EXTINF:-1,Channel 7
+#EXTINF:-1,AMC SERIED
 http://136.176.74.162:80/stream/7/index.ts
-#EXTINF:-1,Channel 8
+#EXTINF:-1,AXN
 http://136.176.74.162:80/stream/8/index.ts
 #EXTINF:-1,gc
 http://136.176.74.162:80/stream/10/index.ts
@@ -399,19 +399,19 @@ http://136.176.74.162:80/stream/10/index.ts
 http://136.176.74.162:80/stream/11/index.ts
 #EXTINF:-1,Adultswim HD
 http://136.176.74.162:80/stream/12/index.ts
-#EXTINF:-1,Channel 13
+#EXTINF:-1,Animal Planet
 http://136.176.74.162:80/stream/13/index.ts
-#EXTINF:-1,.�Hr7 VӍ2L
+#EXTINF:-1,Antena 3
 http://136.176.74.162:80/stream/14/index.ts
 #EXTINF:-1,Atres Series HD
 http://136.176.74.162:80/stream/15/index.ts
-#EXTINF:-1,Channel 16
+#EXTINF:-1,Azteca uno
 http://136.176.74.162:80/stream/16/index.ts
-#EXTINF:-1,Channel 19
+#EXTINF:-1,BBC News
 http://136.176.74.162:80/stream/19/index.ts
-#EXTINF:-1,Channel 20
+#EXTINF:-1,Bitme
 http://136.176.74.162:80/stream/20/index.ts
-#EXTINF:-1,Channel 21
+#EXTINF:-1,Baby tv
 http://136.176.74.162:80/stream/21/index.ts
 #EXTINF:-1,Channel 22
 http://136.176.74.162:80/stream/22/index.ts
