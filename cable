@@ -16,12 +16,18 @@ https://136.176.74.162:443/stream/74/index.m3u8
 https://136.176.74.162:443/stream/11/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
 http://136.176.74.162:80/stream/154/index.ts
+#EXTINF:-1,Beisbol Latino HD
+https://136.176.74.162:443/stream/24/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Azteca 1 HD
 https://136.176.74.162:443/stream/16/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",Dream Works HD
 https://136.176.74.162:443/stream/66/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",BIT ME HD
+https://136.176.74.162:443/stream/20/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="NIÑOS",Baby TV SD
+https://136.176.74.162:443/stream/21/index.m3u8
 
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC HD
@@ -42,6 +48,9 @@ https://136.176.74.162:443/stream/14/index.m3u8
 #EXTINF:-1  ,Atres Series HD
 https://136.176.74.162:443/stream/15/index.m3u8
 
+#EXTINF:-1 type="stream" channelId="-1" logo="INFANTIL" group-title="MUSICA",Bandamax HD
+https://136.176.74.162:443/stream/22/index.m3u8
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",24 HRS SD 
 https://136.176.74.162:443/stream/1/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",AL Jazeera HD
@@ -57,14 +66,9 @@ https://136.176.74.162:443/stream/12/index.m3u8
 
 #EXTINF:-1,BBC News HD
 https://136.176.74.162:443/stream/19/index.m3u8
-#EXTINF:-1,BIT ME HD
-https://136.176.74.162:443/stream/20/index.m3u8
-#EXTINF:-1,Baby TV SD
-https://136.176.74.162:443/stream/21/index.m3u8
-#EXTINF:-1,Bandamax HD
-https://136.176.74.162:443/stream/22/index.m3u8
-#EXTINF:-1,Beisbol Latino HD
-https://136.176.74.162:443/stream/24/index.m3u8
+
+
+
 #EXTINF:-1,CNN EN Espanol SD
 https://136.176.74.162:443/stream/25/index.m3u8
 #EXTINF:-1,CNN HD
