@@ -16,6 +16,9 @@ https://136.176.74.162:443/stream/74/index.m3u8
 https://136.176.74.162:443/stream/11/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
 http://136.176.74.162:80/stream/154/index.ts
+
+#EXTINF:-1,F1 HD
+https://136.176.74.162:443/stream/80/index.m3u8
 #EXTINF:-1,Beisbol Latino HD
 https://136.176.74.162:443/stream/24/index.m3u8
 
@@ -27,6 +30,8 @@ https://136.176.74.162:443/stream/32/index.m3u8
 https://136.176.74.162:443/stream/34/index.m3u8
 #EXTINF:-1,Canal 9 HD
 https://136.176.74.162:443/stream/35/index.m3u8
+#EXTINF:-1,Excelsior HD
+https://136.176.74.162:443/stream/79/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Dream Works HD
 https://136.176.74.162:443/stream/66/index.m3u8
@@ -51,7 +56,8 @@ https://136.176.74.162:443/stream/7/index.m3u8
 https://136.176.74.162:443/stream/8/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",A&E HD 
 https://136.176.74.162:443/stream/10/index.m3u8
-
+#EXTINF:-1,FX HD
+https://136.176.74.162:443/stream/86/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Animal Planet HD
 https://136.176.74.162:443/stream/13/index.m3u8
@@ -93,9 +99,12 @@ https://136.176.74.162:443/stream/22/index.m3u8
 https://136.176.74.162:443/stream/12/index.m3u8
 #EXTINF:-1,Comedy Central HD
 https://136.176.74.162:443/stream/46/index.m3u8
+#EXTINF:-1,Distrito Comedia HD
+https://136.176.74.162:443/stream/64/index.m3u8
 
 
-
+#EXTINF:-1,E Entertainment HD
+https://136.176.74.162:443/stream/67/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",24 HRS SD 
 https://136.176.74.162:443/stream/1/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="OTROS",AL Jazeera HD
@@ -108,48 +117,29 @@ https://136.176.74.162:443/stream/25/index.m3u8
 https://136.176.74.162:443/stream/26/index.m3u8
 #EXTINF:-1,CV Shopping SD
 https://136.176.74.162:443/stream/27/index.m3u8
-
-
-
 #EXTINF:-1,Clan HD
 https://136.176.74.162:443/stream/42/index.m3u8
 #EXTINF:-1,Cnbc HD
 https://136.176.74.162:443/stream/43/index.m3u8
 #EXTINF:-1,Cnni SD
 https://136.176.74.162:443/stream/44/index.m3u8
-
-
-
-
-#EXTINF:-1,Distrito Comedia HD
-https://136.176.74.162:443/stream/64/index.m3u8
 #EXTINF:-1,Dogtv SD
 https://136.176.74.162:443/stream/65/index.m3u8
-
-
-#EXTINF:-1,E Entertainment HD
-https://136.176.74.162:443/stream/67/index.m3u8
 #EXTINF:-1,EL Financiero HD
 https://136.176.74.162:443/stream/68/index.m3u8
 #EXTINF:-1,Edye HD
 https://136.176.74.162:443/stream/69/index.m3u8
-
-
-
 #EXTINF:-1,Euronews SD
 https://136.176.74.162:443/stream/76/index.m3u8
 #EXTINF:-1,Europa HD
 https://136.176.74.162:443/stream/77/index.m3u8
 #EXTINF:-1,Ewtn SD
 https://136.176.74.162:443/stream/78/index.m3u8
-#EXTINF:-1,Excelsior HD
-https://136.176.74.162:443/stream/79/index.m3u8
-#EXTINF:-1,F1 HD
-https://136.176.74.162:443/stream/80/index.m3u8
+
+
 #EXTINF:-1,FOX News HD
 https://136.176.74.162:443/stream/81/index.m3u8
-#EXTINF:-1,FX HD
-https://136.176.74.162:443/stream/86/index.m3u8
+
 #EXTINF:-1,Food NET HD
 https://136.176.74.162:443/stream/88/index.m3u8
 #EXTINF:-1,Foro TV HD
