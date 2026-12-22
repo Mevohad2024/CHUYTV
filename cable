@@ -35,8 +35,12 @@ https://136.176.74.162:443/stream/32/index.m3u8
 https://136.176.74.162:443/stream/34/index.m3u8
 #EXTINF:-1,Canal 9 HD
 https://136.176.74.162:443/stream/35/index.m3u8
-#EXTINF:-1,Food NET HD
-https://136.176.74.162:443/stream/88/index.m3u8
+#EXTINF:-1,Imagen TV HD
+https://136.176.74.162:443/stream/115/index.m3u8
+#EXTINF:-1,LAS Estrellas 1Hrs SD
+https://136.176.74.162:443/stream/118/index.m3u8
+#EXTINF:-1,LAS Estrellas 2Hrs HD
+https://136.176.74.162:443/stream/119/index.m3u8
 #EXTINF:-1,Excelsior HD
 https://136.176.74.162:443/stream/79/index.m3u8
 
@@ -97,6 +101,8 @@ https://136.176.74.162:443/stream/53/index.m3u8
 https://136.176.74.162:443/stream/111/index.m3u8
 #EXTINF:-1,History Channel HD
 https://136.176.74.162:443/stream/112/index.m3u8
+#EXTINF:-1,Food NET HD
+https://136.176.74.162:443/stream/88/index.m3u8
 #EXTINF:-1,Discovery Home AND Garden HD
 https://136.176.74.162:443/stream/54/index.m3u8
 #EXTINF:-1,Discovery Home AND Health HD
@@ -178,12 +184,7 @@ https://136.176.74.162:443/stream/91/index.m3u8
 #EXTINF:-1,Heraldo TV
 https://136.176.74.162:443/stream/110/index.m3u8
 
-#EXTINF:-1,Imagen TV HD
-https://136.176.74.162:443/stream/115/index.m3u8
-#EXTINF:-1,LAS Estrellas 1Hrs SD
-https://136.176.74.162:443/stream/118/index.m3u8
-#EXTINF:-1,LAS Estrellas 2Hrs HD
-https://136.176.74.162:443/stream/119/index.m3u8
+
 #EXTINF:-1,Lifetime HD
 https://136.176.74.162:443/stream/122/index.m3u8
 #EXTINF:-1,MTV HD
