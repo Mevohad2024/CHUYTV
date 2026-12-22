@@ -45,6 +45,9 @@ https://136.176.74.162:443/stream/24/index.m3u8
 https://136.176.74.162:443/stream/98/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Adrenalina HD
 https://136.176.74.162:443/stream/11/index.m3u8
+#EXTINF:-1,NBA HD
+https://136.176.74.162:443/stream/131/index.m3u8
+
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Azteca 1 HD
 https://136.176.74.162:443/stream/16/index.m3u8
@@ -86,9 +89,20 @@ https://136.176.74.162:443/stream/57/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Baby TV SD
 https://136.176.74.162:443/stream/21/index.m3u8
 
-
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Studio Universal HD
+https://136.176.74.162:443/stream/161/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Cinecanal HD
 https://136.176.74.162:443/stream/40/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Space HD
+https://136.176.74.162:443/stream/158/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Star Channel HD
+https://136.176.74.162:443/stream/159/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Star HD
+https://136.176.74.162:443/stream/160/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Sony HD
+https://136.176.74.162:443/stream/156/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Sony Movies HD
+https://136.176.74.162:443/stream/157/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO 2 HD
 https://136.176.74.162:443/stream/100/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Family HD
@@ -101,6 +115,9 @@ https://136.176.74.162:443/stream/103/index.m3u8
 https://136.176.74.162:443/stream/104/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Signature HD
 https://136.176.74.162:443/stream/106/index.m3u8
+
+
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus HD
 https://136.176.74.162:443/stream/94/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Premier 2HR HD
@@ -158,6 +175,8 @@ https://136.176.74.162:443/stream/15/index.m3u8
 https://136.176.74.162:443/stream/49/index.m3u8
 #EXTINF:-1,DE Pelicula SD
 https://136.176.74.162:443/stream/50/index.m3u8
+#EXTINF:-1,MX Nuestro Cine SD
+https://136.176.74.162:443/stream/125/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
 https://136.176.74.162:443/stream/22/index.m3u8
@@ -211,13 +230,11 @@ https://136.176.74.162:443/stream/91/index.m3u8
 https://136.176.74.162:443/stream/122/index.m3u8
 #EXTINF:-1,MTV HD
 https://136.176.74.162:443/stream/124/index.m3u8
-#EXTINF:-1,MX Nuestro Cine SD
-https://136.176.74.162:443/stream/125/index.m3u8
 
 
 
-#EXTINF:-1,NBA HD
-https://136.176.74.162:443/stream/131/index.m3u8
+
+
 #EXTINF:-1,NFL HD
 https://136.176.74.162:443/stream/132/index.m3u8
 #EXTINF:-1,NHK HD
@@ -242,18 +259,7 @@ https://136.176.74.162:443/stream/145/index.m3u8
 
 
 
-#EXTINF:-1,Sony HD | Ecatepec|
-https://136.176.74.162:443/stream/156/index.m3u8
-#EXTINF:-1,Sony Movies HD | Ecatepec|
-https://136.176.74.162:443/stream/157/index.m3u8
-#EXTINF:-1,Space HD | Ecatepec|
-https://136.176.74.162:443/stream/158/index.m3u8
-#EXTINF:-1,Star Channel HD | Ecatepec|
-https://136.176.74.162:443/stream/159/index.m3u8
-#EXTINF:-1,Star HD
-https://136.176.74.162:443/stream/160/index.m3u8
-#EXTINF:-1,Studio Universal HD
-https://136.176.74.162:443/stream/161/index.m3u8
+
 #EXTINF:-1,TCM SD 
 https://136.176.74.162:443/stream/162/index.m3u8
 #EXTINF:-1,TLC HD
@@ -384,7 +390,7 @@ http://136.176.74.162:80/stream/1/index.ts
 http://136.176.74.162:80/stream/5/index.ts
 #EXTINF:-1,AMC
 http://136.176.74.162:80/stream/6/index.ts
-#EXTINF:-1,AMC SERIED
+#EXTINF:-1,AMC SERIES
 http://136.176.74.162:80/stream/7/index.ts
 #EXTINF:-1,AXN
 http://136.176.74.162:80/stream/8/index.ts
@@ -430,35 +436,35 @@ http://136.176.74.162:80/stream/43/index.ts
 http://136.176.74.162:80/stream/44/index.ts
 #EXTINF:-1,Comedy Central HD
 http://136.176.74.162:80/stream/46/index.ts
-#EXTINF:-1,Channel 48
+#EXTINF:-1,NASAtv
 http://136.176.74.162:80/stream/48/index.ts
 #EXTINF:-1,DE Pelicula HD
 http://136.176.74.162:80/stream/49/index.ts
-#EXTINF:-1,Channel 50
+#EXTINF:-1,Dpelicula
 http://136.176.74.162:80/stream/50/index.ts
 #EXTINF:-1,+N
 http://136.176.74.162:80/stream/51/index.ts
 #EXTINF:-1,DW Latino SD
 http://136.176.74.162:80/stream/52/index.ts
-#EXTINF:-1,Channel 53
+#EXTINF:-1,Discovery
 http://136.176.74.162:80/stream/53/index.ts
-#EXTINF:-1,Channel 54
+#EXTINF:-1,HGTV
 http://136.176.74.162:80/stream/54/index.ts
-#EXTINF:-1,Channel 55
+#EXTINF:-1,H&H
 http://136.176.74.162:80/stream/55/index.ts
-#EXTINF:-1,Channel 56
+#EXTINF:-1,ID
 http://136.176.74.162:80/stream/56/index.ts
 #EXTINF:-1,Discovery Kids HD
 http://136.176.74.162:80/stream/57/index.ts
-#EXTINF:-1,Channel 58
+#EXTINF:-1,science
 http://136.176.74.162:80/stream/58/index.ts
 #EXTINF:-1,Discovery Theater HD
 http://136.176.74.162:80/stream/59/index.ts
-#EXTINF:-1,Channel 60
+#EXTINF:-1,turbo
 http://136.176.74.162:80/stream/60/index.ts
-#EXTINF:-1,Channel 61
+#EXTINF:-1,theater
 http://136.176.74.162:80/stream/61/index.ts
-#EXTINF:-1,Channel 62
+#EXTINF:-1,Disney
 http://136.176.74.162:80/stream/62/index.ts
 #EXTINF:-1,Channel 63
 http://136.176.74.162:80/stream/63/index.ts
