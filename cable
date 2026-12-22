@@ -48,6 +48,26 @@ https://136.176.74.162:443/stream/57/index.m3u8
 
 #EXTINF:-1,Cinecanal HD
 https://136.176.74.162:443/stream/40/index.m3u8
+#EXTINF:-1,HBO 2 HD
+https://136.176.74.162:443/stream/100/index.m3u8
+#EXTINF:-1,HBO Family HD
+https://136.176.74.162:443/stream/101/index.m3u8
+#EXTINF:-1,HBO HD
+https://136.176.74.162:443/stream/102/index.m3u8
+#EXTINF:-1,HBO Mundi HD
+https://136.176.74.162:443/stream/103/index.m3u8
+#EXTINF:-1,HBO POP HD
+https://136.176.74.162:443/stream/104/index.m3u8
+#EXTINF:-1,HBO Signature HD
+https://136.176.74.162:443/stream/106/index.m3u8
+#EXTINF:-1,Golden Plus HD
+https://136.176.74.162:443/stream/94/index.m3u8
+#EXTINF:-1,Golden Premier 2HR HD
+https://136.176.74.162:443/stream/95/index.m3u8
+#EXTINF:-1,Golden Premier HD
+https://136.176.74.162:443/stream/96/index.m3u8
+#EXTINF:-1,Golden SD
+https://136.176.74.162:443/stream/97/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC HD
 https://136.176.74.162:443/stream/6/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC Series HD 
@@ -146,30 +166,12 @@ https://136.176.74.162:443/stream/88/index.m3u8
 https://136.176.74.162:443/stream/89/index.m3u8
 #EXTINF:-1,France 24 HD
 https://136.176.74.162:443/stream/91/index.m3u8
-#EXTINF:-1,Golden Plus HD
-https://136.176.74.162:443/stream/94/index.m3u8
-#EXTINF:-1,Golden Premier 2HR HD
-https://136.176.74.162:443/stream/95/index.m3u8
-#EXTINF:-1,Golden Premier HD
-https://136.176.74.162:443/stream/96/index.m3u8
-#EXTINF:-1,Golden SD
-https://136.176.74.162:443/stream/97/index.m3u8
+
 
 #EXTINF:-1,Golf Channel HD
 https://136.176.74.162:443/stream/98/index.m3u8
 
-#EXTINF:-1,HBO 2 HD
-https://136.176.74.162:443/stream/100/index.m3u8
-#EXTINF:-1,HBO Family HD
-https://136.176.74.162:443/stream/101/index.m3u8
-#EXTINF:-1,HBO HD
-https://136.176.74.162:443/stream/102/index.m3u8
-#EXTINF:-1,HBO Mundi HD
-https://136.176.74.162:443/stream/103/index.m3u8
-#EXTINF:-1,HBO POP HD
-https://136.176.74.162:443/stream/104/index.m3u8
-#EXTINF:-1,HBO Signature HD
-https://136.176.74.162:443/stream/106/index.m3u8
+
 #EXTINF:-1,HI Sports SD
 https://136.176.74.162:443/stream/108/index.m3u8
 #EXTINF:-1,Heraldo TV
