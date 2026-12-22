@@ -1,10 +1,12 @@
 #EXTM3U
 
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX One
+https://136.176.74.162:443/stream/217/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Tudn HD
 https://136.176.74.162:443/stream/181/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",TUDN
 https://136.176.74.162:443/stream/248/index.m3u8
-#EXTINF:-1,Zona TUDN
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Zona TUDN
 https://136.176.74.162:443/stream/261/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn HD
 https://136.176.74.162:443/stream/75/index.m3u8
@@ -14,6 +16,8 @@ https://136.176.74.162:443/stream/72/index.m3u8
 https://136.176.74.162:443/stream/73/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn 4 HD
 https://136.176.74.162:443/stream/74/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",PX Sports HD
+https://136.176.74.162:443/stream/139/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",HI Sports SD
 https://136.176.74.162:443/stream/108/index.m3u8
 
@@ -84,6 +88,12 @@ https://136.176.74.162:443/stream/38/index.m3u8
 https://136.176.74.162:443/stream/39/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Disney Channel HD
 https://136.176.74.162:443/stream/62/index.m3u8
+#EXTINF:-11 type="stream" channelId="-1" logo="" group-title="NIÑOS",Nick HD
+https://136.176.74.162:443/stream/134/index.m3u8
+#EXTINF:-11 type="stream" channelId="-1" logo="" group-title="NIÑOS",Nick JR HD
+https://136.176.74.162:443/stream/135/index.m3u8
+#EXTINF:-11 type="stream" channelId="-1" logo="" group-title="NIÑOS",Once Ninos SD
+https://136.176.74.162:443/stream/137/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Discovery Kids HD
 https://136.176.74.162:443/stream/57/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Baby TV SD
@@ -139,7 +149,7 @@ https://136.176.74.162:443/stream/86/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Animal Planet HD
 https://136.176.74.162:443/stream/13/index.m3u8
-#EXTINF:-1,NAT GEO HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",NAT GEO HD
 https://136.176.74.162:443/stream/130/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Channel HD
 https://136.176.74.162:443/stream/53/index.m3u8
@@ -223,30 +233,18 @@ https://136.176.74.162:443/stream/81/index.m3u8
 #EXTINF:-1,France 24 HD
 https://136.176.74.162:443/stream/91/index.m3u8
 
-
-
-
 #EXTINF:-1,Lifetime HD
 https://136.176.74.162:443/stream/122/index.m3u8
 #EXTINF:-1,MTV HD
 https://136.176.74.162:443/stream/124/index.m3u8
 
 
-
-
-
 #EXTINF:-1,NFL HD
 https://136.176.74.162:443/stream/132/index.m3u8
 #EXTINF:-1,NHK HD
 https://136.176.74.162:443/stream/133/index.m3u8
-#EXTINF:-1,Nick HD
-https://136.176.74.162:443/stream/134/index.m3u8
-#EXTINF:-1,Nick JR HD
-https://136.176.74.162:443/stream/135/index.m3u8
-#EXTINF:-1,Once Ninos SD
-https://136.176.74.162:443/stream/137/index.m3u8
-#EXTINF:-1,PX Sports HD
-https://136.176.74.162:443/stream/139/index.m3u8
+
+
 
 #EXTINF:-1,Plural TV HD
 https://136.176.74.162:443/stream/142/index.m3u8
@@ -326,8 +324,7 @@ https://136.176.74.162:443/stream/214/index.m3u8
 https://136.176.74.162:443/stream/215/index.m3u8
 #EXTINF:-1,Distrito Comedia
 https://136.176.74.162:443/stream/216/index.m3u8
-#EXTINF:-1,FOX One
-https://136.176.74.162:443/stream/217/index.m3u8
+
 #EXTINF:-1,Golden
 https://136.176.74.162:443/stream/218/index.m3u8
 #EXTINF:-1,Golden Edge
