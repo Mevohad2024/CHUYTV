@@ -17,6 +17,23 @@ https://136.176.74.162:443/stream/108/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
 http://136.176.74.162:80/stream/154/index.ts
+#EXTINF:-1,SKY Sports HD
+https://136.176.74.162:443/stream/154/index.m3u8
+#EXTINF:-1,SKY Live Event 1 HD 
+https://136.176.74.162:443/stream/146/index.m3u8
+#EXTINF:-1,SKY Live Event 2 HD
+https://136.176.74.162:443/stream/147/index.m3u8
+#EXTINF:-1,SKY Live Event 4 HD
+https://136.176.74.162:443/stream/148/index.m3u8
+#EXTINF:-1,SKY Live Event 5 HD
+https://136.176.74.162:443/stream/149/index.m3u8
+#EXTINF:-1,SKY Sports 16 HD
+https://136.176.74.162:443/stream/151/index.m3u8
+#EXTINF:-1,SKY Sports 21 HD
+https://136.176.74.162:443/stream/152/index.m3u8
+#EXTINF:-1,SKY Sports 24 HD
+https://136.176.74.162:443/stream/153/index.m3u8
+
 
 #EXTINF:-1,F1 HD
 https://136.176.74.162:443/stream/80/index.m3u8
@@ -219,22 +236,7 @@ https://136.176.74.162:443/stream/143/index.m3u8
 https://136.176.74.162:443/stream/144/index.m3u8
 #EXTINF:-1,SKY Baby First SD
 https://136.176.74.162:443/stream/145/index.m3u8
-#EXTINF:-1,SKY Live Event 1 HD 
-https://136.176.74.162:443/stream/146/index.m3u8
-#EXTINF:-1,SKY Live Event 2 HD
-https://136.176.74.162:443/stream/147/index.m3u8
-#EXTINF:-1,SKY Live Event 4 HD
-https://136.176.74.162:443/stream/148/index.m3u8
-#EXTINF:-1,SKY Live Event 5 HD
-https://136.176.74.162:443/stream/149/index.m3u8
-#EXTINF:-1,SKY Sports 16 HD
-https://136.176.74.162:443/stream/151/index.m3u8
-#EXTINF:-1,SKY Sports 21 HD
-https://136.176.74.162:443/stream/152/index.m3u8
-#EXTINF:-1,SKY Sports 24 HD
-https://136.176.74.162:443/stream/153/index.m3u8
-#EXTINF:-1,SKY Sports HD
-https://136.176.74.162:443/stream/154/index.m3u8
+
 
 
 #EXTINF:-1,Sony HD | Ecatepec|
@@ -404,7 +406,7 @@ http://136.176.74.162:80/stream/19/index.ts
 http://136.176.74.162:80/stream/20/index.ts
 #EXTINF:-1,Baby tv
 http://136.176.74.162:80/stream/21/index.ts
-#EXTINF:-1,Channel 22
+#EXTINF:-1,Bandamax
 http://136.176.74.162:80/stream/22/index.ts
 #EXTINF:-1,CNN EN Espanol SD
 http://136.176.74.162:80/stream/25/index.ts
@@ -414,13 +416,13 @@ http://136.176.74.162:80/stream/27/index.ts
 http://136.176.74.162:80/stream/32/index.ts
 #EXTINF:-1,Canal 6 Plus HD
 http://136.176.74.162:80/stream/34/index.ts
-#EXTINF:-1,Channel 35
+#EXTINF:-1,Nueve
 http://136.176.74.162:80/stream/35/index.ts
 #EXTINF:-1,Cartoon Network HD
 http://136.176.74.162:80/stream/38/index.ts
-#EXTINF:-1,Channel 39
+#EXTINF:-1,Cartoonito
 http://136.176.74.162:80/stream/39/index.ts
-#EXTINF:-1,Channel 43
+#EXTINF:-1,Cnbc
 http://136.176.74.162:80/stream/43/index.ts
 #EXTINF:-1,Cnni SD
 http://136.176.74.162:80/stream/44/index.ts
