@@ -171,100 +171,100 @@ https://136.176.74.162:443/stream/21/index.m3u8
 
 
 
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Studio Universal HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Studio Universal HD
 https://136.176.74.162:443/stream/161/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Cinecanal HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Cinecanal HD
 https://136.176.74.162:443/stream/40/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Space HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Space HD
 https://136.176.74.162:443/stream/158/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Star Channel HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Star Channel HD
 https://136.176.74.162:443/stream/159/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Star HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Star HD
 https://136.176.74.162:443/stream/160/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Sony HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Sony HD
 https://136.176.74.162:443/stream/156/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Sony Movies HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Sony Movies HD
 https://136.176.74.162:443/stream/157/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",TNT HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",TNT HD
 https://136.176.74.162:443/stream/164/index.m3u8
-#EXTINF:-1 group-title="CINE",PANICO
+#EXTINF:-1 group-title="C",PANICO
 http://168.181.122.141:9998/play/a00c/index.m3u8
-#EXTINF:-1 group-title="CINE",SPACE HD
+#EXTINF:-1 group-title="C",SPACE HD
 http://168.181.122.141:9998/play/a008/index.m3u8
-#EXTINF:-1 group-title="CINE",TNT
+#EXTINF:-1 group-title="C",TNT
 http://168.181.122.141:9998/play/a00h/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO 2 HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO 2 HD
 https://136.176.74.162:443/stream/100/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Family HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO Family HD
 https://136.176.74.162:443/stream/101/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO HD
 https://136.176.74.162:443/stream/102/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Mundi HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO Mundi HD
 https://136.176.74.162:443/stream/103/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO POP HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO POP HD
 https://136.176.74.162:443/stream/104/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Signature HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",HBO Signature HD
 https://136.176.74.162:443/stream/106/index.m3u8
-#EXTINF:-1 group-title="CINE",Universal Channel HD
+#EXTINF:-1 group-title="C",Universal Channel HD
 https://136.176.74.162:443/stream/184/index.m3u8
-#EXTINF:-1 group-title="CINE",Channel 184
+#EXTINF:-1 group-title="C",Channel 184
 http://136.176.74.162:80/stream/184/index.ts
-#EXTINF:-1 group-title="CINE",Universal Cinema HD
+#EXTINF:-1 group-title="C",Universal Cinema HD
 https://136.176.74.162:443/stream/185/index.m3u8
-#EXTINF:-1 group-title="CINE",Channel 185
+#EXTINF:-1 group-title="C",Channel 185
 http://136.176.74.162:80/stream/185/index.ts
-#EXTINF:-1 group-title="CINE",Universal Comedy HD
+#EXTINF:-1 group-title="C",Universal Comedy HD
 https://136.176.74.162:443/stream/186/index.m3u8
 #EXTINF:-1,Channel 186
 http://136.176.74.162:80/stream/186/index.ts
-#EXTINF:-1 group-title="CINE",Universal Crime HD 
+#EXTINF:-1 group-title="C",Universal Crime HD 
 http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1 group-title="CINE",Channel 188
+#EXTINF:-1 group-title="C",Channel 188
 http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1 group-title="CINE",Universal Premiere HD
+#EXTINF:-1 group-title="C",Universal Premiere HD
 https://136.176.74.162:443/stream/188/index.m3u8
-#EXTINF:-1 group-title="CINE",Channel 188
+#EXTINF:-1 group-title="C",Channel 188
 http://136.176.74.162:80/stream/188/index.ts
-#EXTINF:-1 group-title="CINE",Universal Reality HD
+#EXTINF:-1 group-title="C",Universal Reality HD
 https://136.176.74.162:443/stream/189/index.m3u8
-#EXTINF:-1 group-title="CINE",Universal Reality HD
+#EXTINF:-1 group-title="C",Universal Reality HD
 |http://136.176.74.162:80/stream/189/index.ts
 
 
 
 
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden
 https://136.176.74.162:443/stream/218/index.m3u8
-#EXTINF:-1 group-title="CINE",GOLDEN
+#EXTINF:-1 group-title="C",GOLDEN
 http://168.181.122.141:9999/play/a035/index.m3u8
 
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Edge
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Edge
 https://136.176.74.162:443/stream/219/index.m3u8
-#EXTINF:-1 group-title="CINE",GOLDEN EDGE
+#EXTINF:-1 group-title="C",GOLDEN EDGE
 http://168.181.122.141:9999/play/a036/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Multiplex
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Multiplex
 https://136.176.74.162:443/stream/220/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Plus
 https://136.176.74.162:443/stream/221/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Plus HD
 https://136.176.74.162:443/stream/94/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Premier 2HR HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Premier 2HR HD
 https://136.176.74.162:443/stream/95/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Premier HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Premier HD
 https://136.176.74.162:443/stream/96/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden SD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden SD
 https://136.176.74.162:443/stream/97/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",AMC HD
 https://136.176.74.162:443/stream/6/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AMC Series HD 
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",AMC Series HD 
 https://136.176.74.162:443/stream/7/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",AXN HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",AXN HD
 https://136.176.74.162:443/stream/8/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",A&E HD 
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",A&E HD 
 https://136.176.74.162:443/stream/10/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",FX HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",FX HD
 https://136.176.74.162:443/stream/86/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Lifetime HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Lifetime HD
 https://136.176.74.162:443/stream/122/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Animal Planet HD
@@ -279,10 +279,11 @@ https://136.176.74.162:443/stream/111/index.m3u8
 https://136.176.74.162:443/stream/112/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Food NET HD
 https://136.176.74.162:443/stream/88/index.m3u8
-#EXTINF:-1 group-title="-",HGTV HD SPS
-http://168.181.122.141:9994/play/a08b/index.m3u8
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Home AND Garden HD
 https://136.176.74.162:443/stream/54/index.m3u8
+#EXTINF:-1 group-title="CULTURA",HGTV HD SPS
+http://168.181.122.141:9994/play/a08b/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Home AND Health HD
 https://136.176.74.162:443/stream/55/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery ID HD
@@ -299,19 +300,19 @@ https://136.176.74.162:443/stream/60/index.m3u8
 https://136.176.74.162:443/stream/61/index.m3u8
 
 
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",Antena 3 HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",Antena 3 HD
 https://136.176.74.162:443/stream/14/index.m3u8
-#EXTINF:-1   type="stream" channelId="-1" logo="" group-title="SERIES",Atres Series HD
+#EXTINF:-1   type="stream" channelId="-1" logo="" group-title="S",Atres Series HD
 https://136.176.74.162:443/stream/15/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",DE Pelicula HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",DE Pelicula HD
 https://136.176.74.162:443/stream/49/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",DE Pelicula SD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",DE Pelicula SD
 https://136.176.74.162:443/stream/50/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",MX Nuestro Cine SD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",MX Nuestro Cine SD
 https://136.176.74.162:443/stream/125/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",TCM SD 
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",TCM SD 
 https://136.176.74.162:443/stream/162/index.m3u8
-#EXTINF:-1 group-title="-",TNT SERIES HD
+#EXTINF:-1 group-title="S",TNT SERIES HD
 http://168.181.122.141:9998/play/a005/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica Plus HD
@@ -332,9 +333,9 @@ https://136.176.74.162:443/stream/124/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="COMEDIA",Adultswim HD 
 https://136.176.74.162:443/stream/12/index.m3u8
-#EXTINF:-1,Comedy Central HD
+#EXTINF:-1 group-title="COMEDIA",Comedy Central HD
 https://136.176.74.162:443/stream/46/index.m3u8
-#EXTINF:-1,Distrito Comedia HD
+#EXTINF:-1 group-title="COMEDIA",Distrito Comedia HD
 https://136.176.74.162:443/stream/64/index.m3u8
 
 #EXTINF:-1,E Entertainment HD
@@ -677,8 +678,6 @@ http://136.176.74.162:80/stream/135/index.ts
 http://136.176.74.162:80/stream/137/index.ts
 #EXTINF:-1,Channel 139
 http://136.176.74.162:80/stream/139/index.ts
-#EXTINF:-1,Channel 140
-http://136.176.74.162:80/stream/140/index.ts
 
 #EXTINF:-1,Channel 142
 http://136.176.74.162:80/stream/142/index.ts
