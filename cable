@@ -53,10 +53,13 @@ https://136.176.74.162:443/stream/98/index.m3u8
 https://136.176.74.162:443/stream/11/index.m3u8
 #EXTINF:-1,NBA HD
 https://136.176.74.162:443/stream/131/index.m3u8
-
+#EXTINF:-1,Real Madrid HD
+https://136.176.74.162:443/stream/144/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Azteca 1 HD
 https://136.176.74.162:443/stream/16/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA,Azteca uno
+http://136.176.74.162:80/stream/16/index.ts
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Canal 5 HD
 https://136.176.74.162:443/stream/32/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Canal 6 Plus HD
@@ -73,11 +76,11 @@ https://136.176.74.162:443/stream/118/index.m3u8
 https://136.176.74.162:443/stream/119/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Excelsior HD
 https://136.176.74.162:443/stream/79/index.m3u8
-#EXTINF:-1,Milenio HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA,Milenio HD
 https://136.176.74.162:443/stream/128/index.m3u8
-#EXTINF:-1,Foro TV HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA,Foro TV HD
 https://136.176.74.162:443/stream/89/index.m3u8
-#EXTINF:-1,Heraldo TV
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA,Heraldo TV
 https://136.176.74.162:443/stream/110/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Dream Works HD
@@ -129,9 +132,42 @@ https://136.176.74.162:443/stream/103/index.m3u8
 https://136.176.74.162:443/stream/104/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Signature HD
 https://136.176.74.162:443/stream/106/index.m3u8
+#EXTINF:-1,Universal Channel HD
+https://136.176.74.162:443/stream/184/index.m3u8
+#EXTINF:-1,Channel 184
+http://136.176.74.162:80/stream/184/index.ts
+#EXTINF:-1,Universal Cinema HD
+https://136.176.74.162:443/stream/185/index.m3u8
+#EXTINF:-1,Channel 185
+http://136.176.74.162:80/stream/185/index.ts
+#EXTINF:-1,Universal Comedy HD
+https://136.176.74.162:443/stream/186/index.m3u8
+#EXTINF:-1,Channel 186
+http://136.176.74.162:80/stream/186/index.ts
+#EXTINF:-1,Universal Crime HD 
+http://136.176.74.162:80/stream/187/index.ts
+#EXTINF:-1,Channel 188
+http://136.176.74.162:80/stream/187/index.ts
+#EXTINF:-1,Universal Premiere HD
+https://136.176.74.162:443/stream/188/index.m3u8
+#EXTINF:-1,Channel 188
+http://136.176.74.162:80/stream/188/index.ts
+#EXTINF:-1,Universal Reality HD
+https://136.176.74.162:443/stream/189/index.m3u8
+#EXTINF:-1,Universal Reality HD
+|http://136.176.74.162:80/stream/189/index.ts
 
 
 
+
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden
+https://136.176.74.162:443/stream/218/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Edge
+https://136.176.74.162:443/stream/219/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Multiplex
+https://136.176.74.162:443/stream/220/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus
+https://136.176.74.162:443/stream/221/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus HD
 https://136.176.74.162:443/stream/94/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Premier 2HR HD
@@ -185,18 +221,26 @@ https://136.176.74.162:443/stream/61/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",Antena 3 HD
 https://136.176.74.162:443/stream/14/index.m3u8
-#EXTINF:-1  ,Atres Series HD
+#EXTINF:-1   type="stream" channelId="-1" logo="" group-title="SERIES",Atres Series HD
 https://136.176.74.162:443/stream/15/index.m3u8
-#EXTINF:-1,DE Pelicula HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",DE Pelicula HD
 https://136.176.74.162:443/stream/49/index.m3u8
-#EXTINF:-1,DE Pelicula SD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",DE Pelicula SD
 https://136.176.74.162:443/stream/50/index.m3u8
-#EXTINF:-1,MX Nuestro Cine SD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",MX Nuestro Cine SD
 https://136.176.74.162:443/stream/125/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",TCM SD 
+https://136.176.74.162:443/stream/162/index.m3u8
 
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica Plus HD
+https://136.176.74.162:443/stream/174/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica SD
+https://136.176.74.162:443/stream/175/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit SD 
+https://136.176.74.162:443/stream/176/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
 https://136.176.74.162:443/stream/22/index.m3u8
-#EXTINF:-1,MTV HD
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",MTV HD
 https://136.176.74.162:443/stream/124/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="COMEDIA",Adultswim HD 
@@ -208,9 +252,9 @@ https://136.176.74.162:443/stream/64/index.m3u8
 
 #EXTINF:-1,E Entertainment HD
 https://136.176.74.162:443/stream/67/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="-",24 HRS SD 
+#EXTINF:-1,24 HRS SD 
 https://136.176.74.162:443/stream/1/index.m3u8
-#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="-",AL Jazeera HD
+#EXTINF:-1,AL Jazeera HD
 https://136.176.74.162:443/stream/5/index.m3u8
 #EXTINF:-1,BBC News HD
 https://136.176.74.162:443/stream/19/index.m3u8
@@ -242,23 +286,14 @@ https://136.176.74.162:443/stream/81/index.m3u8
 https://136.176.74.162:443/stream/91/index.m3u8
 #EXTINF:-1,NHK HD
 https://136.176.74.162:443/stream/133/index.m3u8
-
-
-
 #EXTINF:-1,Plural TV HD
 https://136.176.74.162:443/stream/142/index.m3u8
 #EXTINF:-1,RAI HD
 https://136.176.74.162:443/stream/143/index.m3u8
-#EXTINF:-1,Real Madrid HD
-https://136.176.74.162:443/stream/144/index.m3u8
+
 #EXTINF:-1,SKY Baby First SD
 https://136.176.74.162:443/stream/145/index.m3u8
 
-
-
-
-#EXTINF:-1,TCM SD 
-https://136.176.74.162:443/stream/162/index.m3u8
 #EXTINF:-1,TLC HD
 https://136.176.74.162:443/stream/163/index.m3u8
 
@@ -267,12 +302,7 @@ https://136.176.74.162:443/stream/165/index.m3u8
 #EXTINF:-1,TNT Series HD
 https://136.176.74.162:443/stream/166/index.m3u8
 
-#EXTINF:-1,Telehit Musica Plus HD
-https://136.176.74.162:443/stream/174/index.m3u8
-#EXTINF:-1,Telehit Musica SD
-https://136.176.74.162:443/stream/175/index.m3u8
-#EXTINF:-1,Telehit SD 
-https://136.176.74.162:443/stream/176/index.m3u8
+
 #EXTINF:-1,Telemundo HD 
 https://136.176.74.162:443/stream/177/index.m3u8
 #EXTINF:-1,Tlnovelas HD
@@ -284,16 +314,7 @@ https://136.176.74.162:443/stream/180/index.m3u8
 https://136.176.74.162:443/stream/182/index.m3u8
 #EXTINF:-1,Unicable HD
 https://136.176.74.162:443/stream/183/index.m3u8
-#EXTINF:-1,Universal Channel HD
-https://136.176.74.162:443/stream/184/index.m3u8
-#EXTINF:-1,Universal Cinema HD
-https://136.176.74.162:443/stream/185/index.m3u8
-#EXTINF:-1,Universal Comedy HD
-https://136.176.74.162:443/stream/186/index.m3u8
-#EXTINF:-1,Universal Premiere HD
-https://136.176.74.162:443/stream/188/index.m3u8
-#EXTINF:-1,Universal Reality HD
-https://136.176.74.162:443/stream/189/index.m3u8
+
 #EXTINF:-1,Warner HD
 https://136.176.74.162:443/stream/191/index.m3u8
 #EXTINF:-1,Adrenalina
@@ -323,14 +344,7 @@ https://136.176.74.162:443/stream/215/index.m3u8
 #EXTINF:-1,Distrito Comedia
 https://136.176.74.162:443/stream/216/index.m3u8
 
-#EXTINF:-1,Golden
-https://136.176.74.162:443/stream/218/index.m3u8
-#EXTINF:-1,Golden Edge
-https://136.176.74.162:443/stream/219/index.m3u8
-#EXTINF:-1,Golden Multiplex
-https://136.176.74.162:443/stream/220/index.m3u8
-#EXTINF:-1,Golden Plus
-https://136.176.74.162:443/stream/221/index.m3u8
+
 #EXTINF:-1,Guerra de Chistes
 https://136.176.74.162:443/stream/222/index.m3u8
 #EXTINF:-1,Las 3 Marias
@@ -401,8 +415,7 @@ http://136.176.74.162:80/stream/13/index.ts
 http://136.176.74.162:80/stream/14/index.ts
 #EXTINF:-1,Atres Series HD
 http://136.176.74.162:80/stream/15/index.ts
-#EXTINF:-1,Azteca uno
-http://136.176.74.162:80/stream/16/index.ts
+
 #EXTINF:-1,BBC News
 http://136.176.74.162:80/stream/19/index.ts
 #EXTINF:-1,Bitme
@@ -650,21 +663,10 @@ http://136.176.74.162:80/stream/181/index.ts
 http://136.176.74.162:80/stream/182/index.ts
 #EXTINF:-1,Unicable HD
 http://136.176.74.162:80/stream/183/index.ts
-#EXTINF:-1,Channel 184
-http://136.176.74.162:80/stream/184/index.ts
-#EXTINF:-1,Channel 185
-http://136.176.74.162:80/stream/185/index.ts
-#EXTINF:-1,Channel 186
-http://136.176.74.162:80/stream/186/index.ts
-#EXTINF:-1,Universal Crime HD 
-http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1,Channel 188
-http://136.176.74.162:80/stream/188/index.ts
-#EXTINF:-1,m
-|http://136.176.74.162:80/stream/189/index.ts
-#EXTINF:-1,Channel 190
-http://136.176.74.162:80/stream/190/index.ts
-#EXTINF:-1,Channel 191
+
+
+
+#EXTINF:-1,Warner
 http://136.176.74.162:80/stream/191/index.ts
 
 
