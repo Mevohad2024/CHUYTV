@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://s2.imgltv.com/uploads/1797441593406_239251453.jpg" group-title="IPTV",AR: MBC MASR COMEDY 4K
-http://shofeg.com:80/live/toto030/03037766/372256.ts
-
 #EXTINF:-1 group-title="Usa",UNIMAS MIAMI
 http://168.181.122.141:9995/play/a05z/index.m3u8
 #EXTINF:-1 group-title="Usa",Univision East HD MIAMI
