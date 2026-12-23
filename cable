@@ -3,10 +3,12 @@
 #EXTINF:-1 tvg-logo="https://s2.imgltv.com/uploads/1797441593406_239251453.jpg" group-title="IPTV",AR: MBC MASR COMEDY 4K
 http://shofeg.com:80/live/toto030/03037766/372256.ts
 
-#EXTINF:-1 group-title="-",UNIMAS MIAMI
+#EXTINF:-1 group-title="Usa",UNIMAS MIAMI
 http://168.181.122.141:9995/play/a05z/index.m3u8
-#EXTINF:-1 group-title="-",Univision East HD MIAMI
+#EXTINF:-1 group-title="Usa",Univision East HD MIAMI
 http://168.181.122.141:9995/play/a063/index.m3u8
+#EXTINF:-1 group-title="Usa",UNIVISION
+http://168.181.122.141:9999/play/a033/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX One
 https://136.176.74.162:443/stream/217/index.m3u8
@@ -20,14 +22,24 @@ https://136.176.74.162:443/stream/181/index.m3u8
 https://136.176.74.162:443/stream/248/index.m3u8
 #EXTINF:-1 group-title="Deportes",TUDN MIAMI
 http://168.181.122.141:9995/play/a061/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN SETI
+http://168.181.122.141:9999/play/a02r/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Zona TUDN
 https://136.176.74.162:443/stream/261/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN DEPORTES
+http://168.181.122.141:9998/play/a00k/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN1
+http://168.181.122.141:9999/play/a004/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn HD
 https://136.176.74.162:443/stream/75/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn 2 HD
 https://136.176.74.162:443/stream/72/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN2
+http://168.181.122.141:9999/play/a005/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn 3 HD
 https://136.176.74.162:443/stream/73/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN3
+http://168.181.122.141:9999/play/a032/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn 4 HD
 https://136.176.74.162:443/stream/74/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",PX Sports HD
@@ -134,6 +146,12 @@ https://136.176.74.162:443/stream/156/index.m3u8
 https://136.176.74.162:443/stream/157/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",TNT HD
 https://136.176.74.162:443/stream/164/index.m3u8
+#EXTINF:-1 group-title="CINE",PANICO
+http://168.181.122.141:9998/play/a00c/index.m3u8
+#EXTINF:-1 group-title="CINE",SPACE HD
+http://168.181.122.141:9998/play/a008/index.m3u8
+#EXTINF:-1 group-title="CINE",TNT
+http://168.181.122.141:9998/play/a00h/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO 2 HD
 https://136.176.74.162:443/stream/100/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Family HD
@@ -146,29 +164,29 @@ https://136.176.74.162:443/stream/103/index.m3u8
 https://136.176.74.162:443/stream/104/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",HBO Signature HD
 https://136.176.74.162:443/stream/106/index.m3u8
-#EXTINF:-1,Universal Channel HD
+#EXTINF:-1 group-title="CINE",Universal Channel HD
 https://136.176.74.162:443/stream/184/index.m3u8
-#EXTINF:-1,Channel 184
+#EXTINF:-1 group-title="CINE",Channel 184
 http://136.176.74.162:80/stream/184/index.ts
-#EXTINF:-1,Universal Cinema HD
+#EXTINF:-1 group-title="CINE",Universal Cinema HD
 https://136.176.74.162:443/stream/185/index.m3u8
-#EXTINF:-1,Channel 185
+#EXTINF:-1 group-title="CINE",Channel 185
 http://136.176.74.162:80/stream/185/index.ts
-#EXTINF:-1,Universal Comedy HD
+#EXTINF:-1 group-title="CINE",Universal Comedy HD
 https://136.176.74.162:443/stream/186/index.m3u8
 #EXTINF:-1,Channel 186
 http://136.176.74.162:80/stream/186/index.ts
-#EXTINF:-1,Universal Crime HD 
+#EXTINF:-1 group-title="CINE",Universal Crime HD 
 http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1,Channel 188
+#EXTINF:-1 group-title="CINE",Channel 188
 http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1,Universal Premiere HD
+#EXTINF:-1 group-title="CINE",Universal Premiere HD
 https://136.176.74.162:443/stream/188/index.m3u8
-#EXTINF:-1,Channel 188
+#EXTINF:-1 group-title="CINE",Channel 188
 http://136.176.74.162:80/stream/188/index.ts
-#EXTINF:-1,Universal Reality HD
+#EXTINF:-1 group-title="CINE",Universal Reality HD
 https://136.176.74.162:443/stream/189/index.m3u8
-#EXTINF:-1,Universal Reality HD
+#EXTINF:-1 group-title="CINE",Universal Reality HD
 |http://136.176.74.162:80/stream/189/index.ts
 
 
@@ -176,8 +194,13 @@ https://136.176.74.162:443/stream/189/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden
 https://136.176.74.162:443/stream/218/index.m3u8
+#EXTINF:-1 group-title="CINE",GOLDEN
+http://168.181.122.141:9999/play/a035/index.m3u8
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Edge
 https://136.176.74.162:443/stream/219/index.m3u8
+#EXTINF:-1 group-title="CINE",GOLDEN EDGE
+http://168.181.122.141:9999/play/a036/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Multiplex
 https://136.176.74.162:443/stream/220/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CINE",Golden Plus
@@ -247,17 +270,24 @@ https://136.176.74.162:443/stream/50/index.m3u8
 https://136.176.74.162:443/stream/125/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="SERIES",TCM SD 
 https://136.176.74.162:443/stream/162/index.m3u8
+#EXTINF:-1 group-title="-",TNT SERIES HD
+http://168.181.122.141:9998/play/a005/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica Plus HD
 https://136.176.74.162:443/stream/174/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica SD
 https://136.176.74.162:443/stream/175/index.m3u8
+#EXTINF:-1 group-title="MUSICA",HTV
+http://168.181.122.141:9998/play/a00i/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit SD 
 https://136.176.74.162:443/stream/176/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
 https://136.176.74.162:443/stream/22/index.m3u8
+#EXTINF:-1 group-title="MUSICA",BANDAMAX
+http://168.181.122.141:9999/play/a039/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",MTV HD
 https://136.176.74.162:443/stream/124/index.m3u8
+
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="COMEDIA",Adultswim HD 
 https://136.176.74.162:443/stream/12/index.m3u8
