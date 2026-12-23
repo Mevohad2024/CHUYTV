@@ -1,11 +1,25 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://s2.imgltv.com/uploads/1797441593406_239251453.jpg" group-title="IPTV",AR: MBC MASR COMEDY 4K
+http://shofeg.com:80/live/toto030/03037766/372256.ts
+
+#EXTINF:-1 group-title="-",UNIMAS MIAMI
+http://168.181.122.141:9995/play/a05z/index.m3u8
+#EXTINF:-1 group-title="-",Univision East HD MIAMI
+http://168.181.122.141:9995/play/a063/index.m3u8
+
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX One
 https://136.176.74.162:443/stream/217/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX
+http://168.181.122.141:9994/play/a09h/index.m3u8
+#EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX HD Ampro
+http://168.181.122.141:9994/play/a09g/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Tudn HD
 https://136.176.74.162:443/stream/181/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",TUDN
 https://136.176.74.162:443/stream/248/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN MIAMI
+http://168.181.122.141:9995/play/a061/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Zona TUDN
 https://136.176.74.162:443/stream/261/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Espn HD
@@ -201,6 +215,8 @@ https://136.176.74.162:443/stream/111/index.m3u8
 https://136.176.74.162:443/stream/112/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Food NET HD
 https://136.176.74.162:443/stream/88/index.m3u8
+#EXTINF:-1 group-title="-",HGTV HD SPS
+http://168.181.122.141:9994/play/a08b/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Home AND Garden HD
 https://136.176.74.162:443/stream/54/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Home AND Health HD
