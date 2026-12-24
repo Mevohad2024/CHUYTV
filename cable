@@ -13,14 +13,18 @@ https://136.176.74.162:443/stream/217/index.m3u8
 http://168.181.122.141:9994/play/a09h/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX HD Ampro
 http://168.181.122.141:9994/play/a09g/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN SETI
+http://168.181.122.141:9999/play/a02r/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Tudn HD
 https://136.176.74.162:443/stream/181/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",TUDN
 https://136.176.74.162:443/stream/248/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN MPEG2
+http://38.65.175.31:8000/play/pc1b/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN T
+http://38.65.175.31:8000/play/a0qn/index.m3u8
 #EXTINF:-1 group-title="Deportes",TUDN MIAMI
 http://168.181.122.141:9995/play/a061/index.m3u8
-#EXTINF:-1 group-title="Deportes",TUDN SETI
-http://168.181.122.141:9999/play/a02r/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Zona TUDN
 https://136.176.74.162:443/stream/261/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN DEPORTES
@@ -73,9 +77,10 @@ http://38.224.22.255:8000/play/a0at/index.m3u8
 http://38.224.22.255:8000/play/a0bq/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",PX Sports HD
 https://136.176.74.162:443/stream/139/index.m3u8
+#EXTINF:-1 group-title="Deportes",PX SPORTS
+http://38.65.175.31:8000/play/a0ku/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",HI Sports SD
 https://136.176.74.162:443/stream/108/index.m3u8
-
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
 http://136.176.74.162:80/stream/154/index.ts
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
@@ -94,21 +99,29 @@ https://136.176.74.162:443/stream/151/index.m3u8
 https://136.176.74.162:443/stream/152/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports 24 HD
 https://136.176.74.162:443/stream/153/index.m3u8
-
-
+#EXTINF:-1 group-title="Deportes",TVC deportes
+http://38.65.175.31:8000/play/a0mj/index.m3u8
+#EXTINF:-1 group-title="Deportes",AYM
+http://38.65.175.31:8000/play/a0km/index.m3u8
+#EXTINF:-1 group-title="Deportes",AYM SPORT HD
+http://38.65.175.31:8000/play/a0mk/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",F1 HD
 https://136.176.74.162:443/stream/80/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Beisbol Latino HD
 https://136.176.74.162:443/stream/24/index.m3u8
-#EXTINF:-1,NFL HD
+#EXTINF:-1 group-title="Deportes",NFL HD
 https://136.176.74.162:443/stream/132/index.m3u8
+#EXTINF:-1 group-title="Deportes",NFL
+http://38.65.175.31:8000/play/a0kk/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Golf Channel HD
 https://136.176.74.162:443/stream/98/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Adrenalina HD
 https://136.176.74.162:443/stream/11/index.m3u8
-#EXTINF:-1,NBA HD
+#EXTINF:-1 group-title="Deportes",NBA HD
 https://136.176.74.162:443/stream/131/index.m3u8
-#EXTINF:-1,Real Madrid HD
+#EXTINF:-1 group-title="Deportes",NBA
+http://38.65.175.31:8000/play/a0kj/index.m3u8
+#EXTINF:-1 group-title="Deportes",Real Madrid HD
 https://136.176.74.162:443/stream/144/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Azteca 1 HD
@@ -168,7 +181,8 @@ https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
 https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Baby TV SD
 https://136.176.74.162:443/stream/21/index.m3u8
-
+#EXTINF:-1,SKY Baby First SD
+https://136.176.74.162:443/stream/145/index.m3u8
 
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Studio Universal HD
@@ -207,37 +221,32 @@ https://136.176.74.162:443/stream/104/index.m3u8
 https://136.176.74.162:443/stream/106/index.m3u8
 #EXTINF:-1 group-title="C",Universal Channel HD
 https://136.176.74.162:443/stream/184/index.m3u8
-#EXTINF:-1 group-title="C",Channel 184
+#EXTINF:-1 group-title="C",Universal Channel HD
 http://136.176.74.162:80/stream/184/index.ts
 #EXTINF:-1 group-title="C",Universal Cinema HD
 https://136.176.74.162:443/stream/185/index.m3u8
-#EXTINF:-1 group-title="C",Channel 185
+#EXTINF:-1 group-title="C",Universal Cinema HD
 http://136.176.74.162:80/stream/185/index.ts
 #EXTINF:-1 group-title="C",Universal Comedy HD
 https://136.176.74.162:443/stream/186/index.m3u8
-#EXTINF:-1,Channel 186
+#EXTINF:-1 group-title="C",Universal Comedy HD
 http://136.176.74.162:80/stream/186/index.ts
 #EXTINF:-1 group-title="C",Universal Crime HD 
 http://136.176.74.162:80/stream/187/index.ts
-#EXTINF:-1 group-title="C",Channel 188
+#EXTINF:-1 group-title="C",Universal Crime HD
 http://136.176.74.162:80/stream/187/index.ts
 #EXTINF:-1 group-title="C",Universal Premiere HD
 https://136.176.74.162:443/stream/188/index.m3u8
-#EXTINF:-1 group-title="C",Channel 188
+#EXTINF:-1 group-title="C",Universal Premiere HD
 http://136.176.74.162:80/stream/188/index.ts
 #EXTINF:-1 group-title="C",Universal Reality HD
 https://136.176.74.162:443/stream/189/index.m3u8
 #EXTINF:-1 group-title="C",Universal Reality HD
 |http://136.176.74.162:80/stream/189/index.ts
-
-
-
-
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden
 https://136.176.74.162:443/stream/218/index.m3u8
 #EXTINF:-1 group-title="C",GOLDEN
 http://168.181.122.141:9999/play/a035/index.m3u8
-
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Edge
 https://136.176.74.162:443/stream/219/index.m3u8
 #EXTINF:-1 group-title="C",GOLDEN EDGE
@@ -279,7 +288,6 @@ https://136.176.74.162:443/stream/111/index.m3u8
 https://136.176.74.162:443/stream/112/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Food NET HD
 https://136.176.74.162:443/stream/88/index.m3u8
-
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery Home AND Garden HD
 https://136.176.74.162:443/stream/54/index.m3u8
 #EXTINF:-1 group-title="CULTURA",HGTV HD SPS
@@ -298,7 +306,8 @@ https://136.176.74.162:443/stream/59/index.m3u8
 https://136.176.74.162:443/stream/60/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="CULTURA",Discovery World HD
 https://136.176.74.162:443/stream/61/index.m3u8
-
+#EXTINF:-1,TLC HD
+https://136.176.74.162:443/stream/163/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",Antena 3 HD
 https://136.176.74.162:443/stream/14/index.m3u8
@@ -379,11 +388,9 @@ https://136.176.74.162:443/stream/142/index.m3u8
 #EXTINF:-1,RAI HD
 https://136.176.74.162:443/stream/143/index.m3u8
 
-#EXTINF:-1,SKY Baby First SD
-https://136.176.74.162:443/stream/145/index.m3u8
 
-#EXTINF:-1,TLC HD
-https://136.176.74.162:443/stream/163/index.m3u8
+
+
 
 #EXTINF:-1,TNT Novelas HD
 https://136.176.74.162:443/stream/165/index.m3u8
