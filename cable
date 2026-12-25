@@ -2,11 +2,23 @@
 
 #EXTINF:-1 group-title="Usa",UNIMAS MIAMI
 http://168.181.122.141:9995/play/a05z/index.m3u8
+#EXTINF:-1 group-title="Usa",UNIMAS
+https://streaming.onnethn.com/UNIMAS/index.m3u8
 #EXTINF:-1 group-title="Usa",Univision East HD MIAMI
 http://168.181.122.141:9995/play/a063/index.m3u8
+#EXTINF:-1 group-title="Usa",Univision
+https://streaming.onnethn.com/UNIVISION/index.m3u8
+#EXTINF:-1 group-title="Usa",Univision
+http://4.30.180.36:8420/wfutdt/index.m3u8?token=test
+#EXTINF:-1 group-title="Usa",Univision
+http://4.30.180.36:8420/wxtvdt/index.m3u8?token=test
 #EXTINF:-1 group-title="Usa",UNIVISION
 http://168.181.122.141:9999/play/a033/index.m3u8
+#EXTINF:-1 group-title="Usa",UNIVISION
+https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
+#EXTINF:-1 group-title="Deportes",Eventos
+http://190.7.19.197:9000/play/a022/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX One
 https://136.176.74.162:443/stream/217/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",FOX
