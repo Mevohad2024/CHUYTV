@@ -27,6 +27,8 @@ http://168.181.122.141:9994/play/a09h/index.m3u8
 http://168.181.122.141:9994/play/a09g/index.m3u8
 #EXTINF:-1 group-title="Deportes",TUDN SETI
 http://168.181.122.141:9999/play/a02r/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN
+http://31.207.91.233:8000/play/a0bv/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Tudn HD
 https://136.176.74.162:443/stream/181/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",TUDN
@@ -87,10 +89,20 @@ http://38.224.22.255:8000/play/a0cm/index.m3u8
 http://38.224.22.255:8000/play/a0at/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN Premium HD
 http://38.224.22.255:8000/play/a0bq/index.m3u8
+#EXTINF:-1 group-title="Deportes",TVC DEPORTES HD
+http://31.207.91.233:8000/play/a0hm/index.m3u8
+#EXTINF:-1 group-title="Deportes",TVC deportes
+http://38.65.175.31:8000/play/a0mj/index.m3u8
+#EXTINF:-1 group-title="Deportes",AYM SPORT HD
+http://38.65.175.31:8000/play/a0mk/index.m3u8
+#EXTINF:-1 group-title="Deportes",AYM SPORTS HD
+http://31.207.91.233:8000/play/a0hn/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",PX Sports HD
 https://136.176.74.162:443/stream/139/index.m3u8
 #EXTINF:-1 group-title="Deportes",PX SPORTS
 http://38.65.175.31:8000/play/a0ku/index.m3u8
+#EXTINF:-1 group-title="Deportes",PX SPORT MEXICO
+http://31.207.91.233:8000/play/a0b5/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",HI Sports SD
 https://136.176.74.162:443/stream/108/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports HD
@@ -111,12 +123,6 @@ https://136.176.74.162:443/stream/151/index.m3u8
 https://136.176.74.162:443/stream/152/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",SKY Sports 24 HD
 https://136.176.74.162:443/stream/153/index.m3u8
-#EXTINF:-1 group-title="Deportes",TVC deportes
-http://38.65.175.31:8000/play/a0mj/index.m3u8
-#EXTINF:-1 group-title="Deportes",AYM
-http://38.65.175.31:8000/play/a0km/index.m3u8
-#EXTINF:-1 group-title="Deportes",AYM SPORT HD
-http://38.65.175.31:8000/play/a0mk/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",F1 HD
 https://136.176.74.162:443/stream/80/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",Beisbol Latino HD
@@ -140,8 +146,12 @@ https://136.176.74.162:443/stream/144/index.m3u8
 https://136.176.74.162:443/stream/16/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA,Azteca uno
 http://136.176.74.162:80/stream/16/index.ts
+#EXTINF:-1 group-title="ABIERTA",607 AZTECA 7 HD
+http://31.207.91.233:8000/play/a0hi/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Canal 5 HD
 https://136.176.74.162:443/stream/32/index.m3u8
+#EXTINF:-1 group-title="Deportes",CANAL 5
+http://31.207.91.233:8000/play/a0ce/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Canal 6 Plus HD
 https://136.176.74.162:443/stream/34/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="ABIERTA",Canal 9 HD
@@ -173,6 +183,8 @@ https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 https://136.176.74.162:443/stream/66/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",BIT ME HD
 https://136.176.74.162:443/stream/20/index.m3u8
+#EXTINF:-1 group-title="NIÑOS",BITME
+http://31.207.91.233:8000/play/a0c0/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Cartoon Network HD
 https://136.176.74.162:443/stream/38/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="NIÑOS",Cartoonito HD
@@ -259,16 +271,24 @@ https://136.176.74.162:443/stream/189/index.m3u8
 https://136.176.74.162:443/stream/218/index.m3u8
 #EXTINF:-1 group-title="C",GOLDEN
 http://168.181.122.141:9999/play/a035/index.m3u8
+#EXTINF:-1 group-title="C",GOLDEN
+http://31.207.91.233:8000/play/a0c5/index.m3u8
+#EXTINF:-1 group-title="C",GOLDEN MPX
+http://31.207.91.233:8000/play/a0ca/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Edge
 https://136.176.74.162:443/stream/219/index.m3u8
 #EXTINF:-1 group-title="C",GOLDEN EDGE
 http://168.181.122.141:9999/play/a036/index.m3u8
+#EXTINF:-1 group-title="C",GOLDEN EDGE
+http://31.207.91.233:8000/play/a0c4/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Multiplex
 https://136.176.74.162:443/stream/220/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Plus
 https://136.176.74.162:443/stream/221/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Plus HD
 https://136.176.74.162:443/stream/94/index.m3u8
+#EXTINF:-1 group-title="C",GOLDEN PLUS
+http://31.207.91.233:8000/play/a0br/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Premier 2HR HD
 https://136.176.74.162:443/stream/95/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="C",Golden Premier HD
@@ -336,6 +356,12 @@ https://136.176.74.162:443/stream/162/index.m3u8
 #EXTINF:-1 group-title="S",TNT SERIES HD
 http://168.181.122.141:9998/play/a005/index.m3u8
 
+#EXTINF:-1 group-title="MUSICA",TELEHIT
+http://31.207.91.233:8000/play/a0c7/index.m3u8
+#EXTINF:-1 group-title="MUSICA",TELEHIT MUSICA
+http://31.207.91.233:8000/play/a0c1/index.m3u8
+#EXTINF:-1 group-title="MUSICA",TELEHIT PLUS
+http://31.207.91.233:8000/play/a0bt/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica Plus HD
 https://136.176.74.162:443/stream/174/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Telehit Musica SD
@@ -346,6 +372,8 @@ http://168.181.122.141:9998/play/a00i/index.m3u8
 https://136.176.74.162:443/stream/176/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",Bandamax HD
 https://136.176.74.162:443/stream/22/index.m3u8
+#EXTINF:-1 group-title="MUSICA",BANDAMAX
+http://31.207.91.233:8000/play/a0c2/index.m3u8
 #EXTINF:-1 group-title="MUSICA",BANDAMAX
 http://168.181.122.141:9999/play/a039/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="MUSICA",MTV HD
