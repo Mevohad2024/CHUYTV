@@ -33,6 +33,8 @@ http://31.207.91.233:8000/play/a0bv/index.m3u8
 https://136.176.74.162:443/stream/181/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="Deportes",TUDN
 https://136.176.74.162:443/stream/248/index.m3u8
+#EXTINF:-1 group-title="Deportes",TUDN Latino
+http://186.33.21.71:5800/play/tudn/index.m3u8
 #EXTINF:-1 group-title="Deportes",TUDN MPEG2
 http://38.65.175.31:8000/play/pc1b/index.m3u8
 #EXTINF:-1 group-title="Deportes",TUDN T
