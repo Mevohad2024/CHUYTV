@@ -355,8 +355,16 @@ https://136.176.74.162:443/stream/50/index.m3u8
 https://136.176.74.162:443/stream/125/index.m3u8
 #EXTINF:-1 type="stream" channelId="-1" logo="" group-title="S",TCM SD 
 https://136.176.74.162:443/stream/162/index.m3u8
+#EXTINF:-1 group-title="S",TNT Series HD
+https://136.176.74.162:443/stream/166/index.m3u8
 #EXTINF:-1 group-title="S",TNT SERIES HD
 http://168.181.122.141:9998/play/a005/index.m3u8
+#EXTINF:-1 group-title="S",TNT Novelas HD
+https://136.176.74.162:443/stream/165/index.m3u8
+#EXTINF:-1 group-title="S",Tlnovelas HD
+https://136.176.74.162:443/stream/179/index.m3u8
+
+
 
 #EXTINF:-1 group-title="MUSICA",TELEHIT
 http://31.207.91.233:8000/play/a0c7/index.m3u8
@@ -431,19 +439,9 @@ https://136.176.74.162:443/stream/142/index.m3u8
 https://136.176.74.162:443/stream/143/index.m3u8
 
 
-
-
-
-#EXTINF:-1,TNT Novelas HD
-https://136.176.74.162:443/stream/165/index.m3u8
-#EXTINF:-1,TNT Series HD
-https://136.176.74.162:443/stream/166/index.m3u8
-
-
 #EXTINF:-1,Telemundo HD 
 https://136.176.74.162:443/stream/177/index.m3u8
-#EXTINF:-1,Tlnovelas HD
-https://136.176.74.162:443/stream/179/index.m3u8
+
 #EXTINF:-1,Tooncast SD
 https://136.176.74.162:443/stream/180/index.m3u8
 
